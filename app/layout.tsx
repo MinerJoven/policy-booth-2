@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { MobileTabBar } from "@/components/layout/MobileTabBar";
 import { SITE_DESCRIPTION, SITE_NAME } from "@/lib/constants";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
@@ -10,7 +11,8 @@ export const metadata: Metadata = {
     default: `${SITE_NAME} | ${SITE_DESCRIPTION}`,
     template: `%s | ${SITE_NAME}`
   },
-  description: "面向在德华人的德国官方政策中文整理、筛选、搜索与来源追踪平台。",
+  description:
+    "欧洲各国政府官方政策中文指南：覆盖欧盟、德国、英国、法国、荷兰等国的签证居留、工作蓝卡、留学、永居入籍与税务医保，每日自动同步翻译。",
   metadataBase: new URL(getSiteUrl())
 };
 
@@ -21,13 +23,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="zh-CN" data-scroll-behavior="smooth">
-      <body className="antialiased">
-        <div className="border-b border-line bg-white px-5 py-1 text-center text-xs leading-5 text-neutral-600">
-          中文翻译和解读仅供参考，重要政策请进入链接阅读原文。
-        </div>
+      <body className="min-h-screen bg-paper text-ink antialiased">
         <Header />
-        <main>{children}</main>
+        <main className="min-h-[70vh]">{children}</main>
         <Footer />
+        <MobileTabBar />
       </body>
     </html>
   );

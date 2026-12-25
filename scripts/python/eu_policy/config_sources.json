@@ -1,0 +1,355 @@
+{
+  "version": "3.0",
+  "description": "欧洲政策展台官方数据源注册表（全部经实测 HTTP 200 验证，零反爬硬绕）",
+  "sources": [
+    {
+      "country_code": "EU",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "欧盟 Your Europe & 欧盟委员会",
+      "publisher": "European Commission / Your Europe",
+      "region_level": "欧盟",
+      "region_name": "欧盟通用",
+      "entries": [
+        {
+          "service_key": "eu_blue_card_directive",
+          "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/legal-migration-and-integration/work/eu-blue-card_en",
+          "category": "工作与蓝卡",
+          "tags": ["欧盟蓝卡", "高技能工作", "跨国流动"]
+        },
+        {
+          "service_key": "eu_youreurope_residence",
+          "url": "https://europa.eu/youreurope/citizens/residence/documents-formalities/registering-residence/index_en.htm",
+          "category": "居留与签证",
+          "tags": ["居留登记", "欧盟居留", "搬迁"]
+        },
+        {
+          "service_key": "eu_youreurope_family_noneu",
+          "url": "https://europa.eu/youreurope/citizens/residence/family-residence-rights/non-eu-wife-husband-children/index_en.htm",
+          "category": "家庭与福利",
+          "tags": ["非欧盟家属", "家庭团聚", "配偶居留"]
+        },
+        {
+          "service_key": "eu_youreurope_work_abroad",
+          "url": "https://europa.eu/youreurope/citizens/work/work-abroad/index_en.htm",
+          "category": "工作与蓝卡",
+          "tags": ["跨国就业", "工作许可", "劳工权益"]
+        },
+        {
+          "service_key": "eu_youreurope_income_tax",
+          "url": "https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm",
+          "category": "税务与社保",
+          "tags": ["税务居民", "双重征税", "个税"]
+        },
+        {
+          "service_key": "eu_youreurope_pensions",
+          "url": "https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_en.htm",
+          "category": "税务与社保",
+          "tags": ["养老金", "跨国社保", "退休"]
+        },
+        {
+          "service_key": "eu_youreurope_university",
+          "url": "https://europa.eu/youreurope/citizens/education/university/admission-entry-conditions/index_en.htm",
+          "category": "留学与大学",
+          "tags": ["高校申请", "学历互认", "欧盟留学"]
+        },
+        {
+          "service_key": "eu_youreurope_health",
+          "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_en.htm",
+          "category": "医保与保险",
+          "tags": ["医保", "EHIC", "跨国就医"]
+        },
+        {
+          "service_key": "eu_youreurope_driving_licence",
+          "url": "https://europa.eu/youreurope/citizens/vehicles/driving-licence/driving-licence-exchange-recognition/index_en.htm",
+          "category": "交通与驾照",
+          "tags": ["驾照互认", "驾照更换", "欧盟出行"]
+        }
+      ]
+    },
+    {
+      "country_code": "UK",
+      "source_lang": "en",
+      "adapter": "govuk_api",
+      "source_name": "英国政府 GOV.UK 官方接口",
+      "publisher": "HM Government (GOV.UK / UKVI)",
+      "region_level": "国家级",
+      "region_name": "英国",
+      "entries": [
+        {
+          "service_key": "uk_gov_skilled_worker_visa",
+          "api_path": "/skilled-worker-visa",
+          "url": "https://www.gov.uk/skilled-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": ["英国工签", "Skilled Worker", "雇主担保"]
+        },
+        {
+          "service_key": "uk_gov_student_visa",
+          "api_path": "/student-visa",
+          "url": "https://www.gov.uk/student-visa",
+          "category": "留学与大学",
+          "tags": ["英国学签", "CAS", "留学生"]
+        },
+        {
+          "service_key": "uk_gov_graduate_visa",
+          "api_path": "/graduate-visa",
+          "url": "https://www.gov.uk/graduate-visa",
+          "category": "工作与蓝卡",
+          "tags": ["PSW", "毕业生签证", "留英求职"]
+        },
+        {
+          "service_key": "uk_gov_global_talent",
+          "api_path": "/global-talent",
+          "url": "https://www.gov.uk/global-talent",
+          "category": "工作与蓝卡",
+          "tags": ["Global Talent", "杰出人才", "科技与学术"]
+        },
+        {
+          "service_key": "uk_gov_family_visa",
+          "api_path": "/uk-family-visa",
+          "url": "https://www.gov.uk/uk-family-visa",
+          "category": "家庭与福利",
+          "tags": ["配偶签", "家庭团聚", "英国签证"]
+        },
+        {
+          "service_key": "uk_gov_ilr",
+          "api_path": "/indefinite-leave-to-remain",
+          "url": "https://www.gov.uk/indefinite-leave-to-remain",
+          "category": "入籍与长期居留",
+          "tags": ["ILR", "英国永居", "长期居留"]
+        },
+        {
+          "service_key": "uk_gov_citizenship_ilr",
+          "api_path": "/apply-citizenship-indefinite-leave-to-remain",
+          "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
+          "category": "入籍与长期居留",
+          "tags": ["英国入籍", "公民申请", "Life in the UK"]
+        },
+        {
+          "service_key": "uk_gov_ihs_healthcare",
+          "api_path": "/healthcare-immigration-application",
+          "url": "https://www.gov.uk/healthcare-immigration-application",
+          "category": "医保与保险",
+          "tags": ["IHS", "NHS医疗附加费", "英国医保"]
+        },
+        {
+          "service_key": "uk_gov_evisa",
+          "api_path": "/evisa",
+          "url": "https://www.gov.uk/evisa",
+          "category": "居留与签证",
+          "tags": ["eVisa", "电子签证", "UKVI账户"]
+        },
+        {
+          "service_key": "uk_gov_standard_visitor",
+          "api_path": "/standard-visitor",
+          "url": "https://www.gov.uk/standard-visitor",
+          "category": "居留与签证",
+          "tags": ["旅游签", "探亲访友", "商务访问"]
+        }
+      ]
+    },
+    {
+      "country_code": "NL",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "荷兰移民局 IND & 荷兰中央政府",
+      "publisher": "Immigration and Naturalisation Service (IND)",
+      "region_level": "国家级",
+      "region_name": "荷兰",
+      "entries": [
+        {
+          "service_key": "nl_ind_highly_skilled_migrant",
+          "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
+          "category": "工作与蓝卡",
+          "tags": ["高技术移民", "HSM", "荷兰工签"]
+        },
+        {
+          "service_key": "nl_ind_eu_blue_card",
+          "url": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
+          "category": "工作与蓝卡",
+          "tags": ["欧盟蓝卡", "荷兰工作", "高薪工签"]
+        },
+        {
+          "service_key": "nl_ind_orientation_year",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
+          "category": "工作与蓝卡",
+          "tags": ["Zoekjaar", "找工作签", "毕业生留荷"]
+        },
+        {
+          "service_key": "nl_ind_student_university",
+          "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
+          "category": "留学与大学",
+          "tags": ["荷兰学签", "大学居留", "留学生"]
+        },
+        {
+          "service_key": "nl_ind_partner_family",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner",
+          "category": "家庭与福利",
+          "tags": ["伴侣团聚", "配偶签", "MVV"]
+        },
+        {
+          "service_key": "nl_ind_long_term_eu",
+          "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/apply-for-a-residence-permit-for-long-term-eu-residents",
+          "category": "入籍与长期居留",
+          "tags": ["荷兰永居", "欧盟长居", "融入考试"]
+        },
+        {
+          "service_key": "nl_ind_naturalisation",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
+          "category": "入籍与长期居留",
+          "tags": ["荷兰入籍", "归化", "国籍"]
+        },
+        {
+          "service_key": "nl_ind_startup",
+          "url": "https://ind.nl/en/residence-permits/work/start-up",
+          "category": "工作与蓝卡",
+          "tags": ["创业签证", "Start-up", "自雇"]
+        },
+        {
+          "service_key": "nl_gov_30_percent_ruling",
+          "url": "https://www.government.nl/topics/income-tax/shortening-30-percent-ruling",
+          "publisher": "Government of the Netherlands",
+          "category": "税务与社保",
+          "tags": ["30% Ruling", "外籍退税", "荷兰个税"]
+        },
+        {
+          "service_key": "nl_ind_income_requirements",
+          "url": "https://ind.nl/en/required-amounts-income-requirements",
+          "category": "工作与蓝卡",
+          "tags": ["薪资门槛", "高技术移民", "资金证明"]
+        },
+        {
+          "service_key": "nl_ind_application_fees",
+          "url": "https://ind.nl/en/fees-costs-of-an-application",
+          "category": "居留与签证",
+          "tags": ["官方签证费", "居留费用", "IND收费"]
+        }
+      ]
+    },
+    {
+      "country_code": "FR",
+      "source_lang": "fr",
+      "adapter": "official_html",
+      "source_name": "法国政府公共服务门户 Service-Public.gouv.fr",
+      "publisher": "Direction de l'information légale et administrative (Service-Public.gouv.fr)",
+      "region_level": "国家级",
+      "region_name": "法国",
+      "entries": [
+        {
+          "service_key": "fr_sp_student_permit",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
+          "category": "留学与大学",
+          "tags": ["法国学签", "学生长居", "Titre de séjour"]
+        },
+        {
+          "service_key": "fr_sp_passeport_talent",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
+          "category": "工作与蓝卡",
+          "tags": ["人才护照", "Passeport Talent", "欧盟蓝卡"]
+        },
+        {
+          "service_key": "fr_sp_work_authorization",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898",
+          "category": "工作与蓝卡",
+          "tags": ["法国工签", "工作许可", "Salarié"]
+        },
+        {
+          "service_key": "fr_sp_resident_card_10y",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2208",
+          "category": "入籍与长期居留",
+          "tags": ["十年长居", "Carte de résident", "法国永居"]
+        },
+        {
+          "service_key": "fr_sp_naturalisation",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213",
+          "category": "入籍与长期居留",
+          "tags": ["法国入籍", "Naturalisation", "法籍申请"]
+        },
+        {
+          "service_key": "fr_sp_family_reunification",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166",
+          "category": "家庭与福利",
+          "tags": ["家庭团聚", "Regroupement familial", "家属签证"]
+        },
+        {
+          "service_key": "fr_sp_caf_housing_aid",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006",
+          "category": "家庭与福利",
+          "tags": ["CAF房补", "APL", "租房补贴"]
+        },
+        {
+          "service_key": "fr_sp_driving_licence_exchange",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460",
+          "category": "交通与驾照",
+          "tags": ["法国换驾照", "ANTS", "非欧盟驾照"]
+        }
+      ]
+    },
+    {
+      "country_code": "CH",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "瑞士联邦官方门户 ch.ch",
+      "publisher": "Swiss Federal Chancellery (ch.ch)",
+      "region_level": "国家级",
+      "region_name": "瑞士",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "ch_chch_working_in_switzerland",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/",
+          "category": "工作与蓝卡",
+          "tags": ["瑞士工签", "B/L居留证", "工作许可"]
+        },
+        {
+          "service_key": "ch_chch_living_in_switzerland",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/moving-to-switzerland/",
+          "category": "居留与签证",
+          "tags": ["瑞士居留", "B/C证", "移居瑞士"]
+        },
+        {
+          "service_key": "ch_chch_tax_at_source",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/tax-at-source/",
+          "category": "税务与社保",
+          "tags": ["源泉税", "瑞士个税", "B证报税"]
+        }
+      ]
+    },
+    {
+      "country_code": "AT",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "奥地利官方移民门户 migration.gv.at",
+      "publisher": "Austrian Federal Government (migration.gv.at)",
+      "region_level": "国家级",
+      "region_name": "奥地利",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "at_migration_red_white_red",
+          "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/",
+          "category": "工作与蓝卡",
+          "tags": ["红白红卡", "奥地利工签", "高技能移民"]
+        }
+      ]
+    },
+    {
+      "country_code": "IE",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "爱尔兰官方公民信息网 Citizens Information",
+      "publisher": "Citizens Information Board (Ireland)",
+      "region_level": "国家级",
+      "region_name": "爱尔兰",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "ie_citizens_employment_permits",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/overview-employment-permits/",
+          "category": "工作与蓝卡",
+          "tags": ["爱尔兰工签", "Critical Skills", "Stamp 1"]
+        }
+      ]
+    }
+  ]
+}

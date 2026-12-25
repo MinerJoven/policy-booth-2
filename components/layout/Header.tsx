@@ -1,36 +1,42 @@
 import Link from "next/link";
-import { ArrowLeft, FileSearch, ShieldCheck } from "lucide-react";
-import { getAdminUser } from "@/lib/auth";
-import { SITE_NAME } from "@/lib/constants";
+import { ArrowLeft, Compass } from "lucide-react";
+import { AuthStatusChip } from "@/components/layout/AuthStatusChip";
+import { INDEX_PORTAL_URL, SITE_NAME } from "@/lib/constants";
 
 const navItems = [
+  { href: "/", label: "首页" },
   { href: "/policies", label: "政策库" },
-  { href: "/search", label: "搜索" },
-  { href: "/about", label: "来源说明" }
+  { href: "/compare", label: "跨国对比" },
+  { href: "/updates", label: "变动雷达" },
+  { href: "/saved", label: "我的清单" },
+  { href: "/jobs", label: "德国岗位" }
 ];
 
-export async function Header() {
-  const isAdmin = Boolean(await getAdminUser());
-
+export function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
-        <div className="flex items-center gap-3">
-          <Link
-            href="https://deyuguantou-index.vercel.app"
-            className="focus-ring inline-flex items-center gap-1.5 rounded-lg border border-line bg-white px-3 py-2 text-xs font-semibold text-neutral-700 shadow-sm transition hover:border-policy-green hover:text-policy-green"
+    <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <a
+            href={INDEX_PORTAL_URL}
+            className="focus-ring inline-flex shrink-0 items-center gap-1 rounded-full border border-line bg-white px-2.5 py-1.5 text-xs font-semibold text-sub shadow-card transition hover:border-policy-green hover:text-policy-green"
           >
-            <ArrowLeft className="h-4 w-4" />
-            导航页
-          </Link>
+            <ArrowLeft className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">返回导航页</span>
+            <span className="sm:hidden">导航</span>
+          </a>
 
-          <Link href="/" className="focus-ring flex items-center gap-3 rounded-lg">
-            <span className="grid h-10 w-10 place-items-center rounded-lg bg-ink text-white">
-              <FileSearch className="h-5 w-5" />
+          <Link href="/" className="focus-ring flex min-w-0 items-center gap-2 rounded-xl">
+            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-policy-green text-white shadow-card">
+              <Compass className="h-5 w-5" />
             </span>
-            <span>
-              <span className="block text-base font-semibold text-ink">{SITE_NAME}</span>
-              <span className="hidden text-xs text-neutral-600 sm:block">官方来源优先的中文政策展台</span>
+            <span className="min-w-0">
+              <span className="block truncate text-base font-extrabold tracking-tight text-ink">
+                {SITE_NAME}
+              </span>
+              <span className="hidden text-[11px] text-sub sm:block">
+                各国政府官方文件 · AI 每日中文同步
+              </span>
             </span>
           </Link>
         </div>
@@ -40,28 +46,16 @@ export async function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="focus-ring rounded-lg px-3 py-2 text-sm font-medium text-neutral-700 transition hover:bg-white hover:text-ink"
+              className="focus-ring rounded-full px-3 py-1.5 text-sm font-semibold text-sub transition hover:bg-white hover:text-ink"
             >
               {item.label}
             </Link>
           ))}
-          {isAdmin ? (
-            <Link
-              href="/admin"
-              className="focus-ring rounded-lg px-3 py-2 text-sm font-medium text-neutral-700 transition hover:bg-white hover:text-ink"
-            >
-              后台
-            </Link>
-          ) : null}
         </nav>
 
-        <Link
-          href="/about"
-          className="focus-ring hidden items-center gap-2 rounded-lg border border-line bg-white px-3 py-2 text-sm font-medium text-neutral-700 shadow-sm transition hover:border-policy-green hover:text-policy-green sm:inline-flex"
-        >
-          <ShieldCheck className="h-4 w-4" />
-          风险边界
-        </Link>
+        <div className="shrink-0">
+          <AuthStatusChip />
+        </div>
       </div>
     </header>
   );

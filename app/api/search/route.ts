@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { listPoliciesData, parseFiltersFromUrl } from "@/lib/data";
+import { listPoliciesData, parseFiltersFromUrl } from "@/lib/data-v2";
 
 export async function GET(request: NextRequest) {
   const url = new URL(request.url);
@@ -15,14 +15,16 @@ export async function GET(request: NextRequest) {
     data: result.data.map((policy) => ({
       id: policy.id,
       slug: policy.slug,
+      countryCode: policy.countryCode,
       titleZh: policy.titleZh,
+      titleOrig: policy.titleOrig,
       summaryZh: policy.summaryZh,
       regionName: policy.regionName,
-      publishedAt: policy.publishedAt,
       category: policy.category,
-      targetGroups: policy.targetGroups,
-      officialUrl: policy.officialUrl,
-      riskLevel: policy.riskLevel
+      feesZh: policy.feesZh,
+      durationZh: policy.durationZh,
+      sourceUrl: policy.sourceUrl,
+      updatedAt: policy.updatedAt
     })),
     total: result.total,
     query: filters.query

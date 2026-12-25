@@ -1,23 +1,36 @@
 import type { MetadataRoute } from "next";
-import { CATEGORIES } from "@/lib/constants";
-import { mockPolicies } from "@/lib/mock-policies";
+import { CATEGORIES, COUNTRIES } from "@/lib/constants";
+import { listPolicySlugsForSitemap } from "@/lib/data-v2";
 import { getSiteUrl } from "@/lib/site-url";
 import { encodeSegment } from "@/lib/utils";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = getSiteUrl();
-  const regions = [...new Set(mockPolicies.map((policy) => policy.regionName))];
+export const revalidate = 3600;
 
-  return [
-    "",
-    "/policies",
-    "/search",
-    "/about",
-    ...mockPolicies.map((policy) => `/policies/${policy.slug}`),
-    ...CATEGORIES.map((category) => `/categories/${encodeSegment(category.value)}`),
-    ...regions.map((region) => `/regions/${encodeSegment(region)}`)
-  ].map((path) => ({
-    url: `${baseUrl}${path}`,
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const baseUrl = getSiteUrl();
+  const policies = await listPolicySlugsForSitemap(1000);
+
+  const staticPaths = ["", "/policies", "/compare", "/updates", "/saved", "/search", "/about"].map(
+    (path) => ({
+      url: `${baseUrl}${path}`,
+      lastModified: new Date()
+    })
+  );
+
+  const countryPaths = COUNTRIES.map((c) => ({
+    url: `${baseUrl}/policies?country=${c.code}`,
     lastModified: new Date()
   }));
+
+  const categoryPaths = CATEGORIES.map((c) => ({
+    url: `${baseUrl}/categories/${encodeSegment(c.value)}`,
+    lastModified: new Date()
+  }));
+
+  const policyPaths = policies.map((p) => ({
+    url: `${baseUrl}/policies/${p.slug}`,
+    lastModified: new Date(p.updatedAt)
+  }));
+
+  return [...staticPaths, ...countryPaths, ...categoryPaths, ...policyPaths];
 }
