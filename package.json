@@ -8,9 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "policy:daily": "python scripts/python/eu_policy/run_daily.py",
-    "policy:collect": "python scripts/python/eu_policy/run_daily.py --collect-only",
-    "policy:translate": "python scripts/python/eu_policy/run_daily.py --translate-only"
+    "policy:export": "python -u scripts/python/eu_policy/run_daily.py --export-pending",
+    "policy:import": "python -u scripts/python/eu_policy/run_daily.py --import-translated"
   },
   "dependencies": {
     "@supabase/ssr": "^0.10.2",

@@ -1,21 +1,21 @@
-# 欧洲政策展台 — 每日自动同步与维护说明
+# 欧洲政策展台 — 每日自动同步与维护说明（原生 Gemini 模式）
 
-## 1. 一键运行命令
+本流水线**不需要任何外部大模型 API Key**，由 Antigravity Scheduled Automation 里的 **Gemini** 原生完成翻译与结构化提炼，Python 只负责确定性的官方抓取、增量指纹比对、404 防误杀下架、严格质量门禁校验与写库刷新缓存。
 
-在仓库根目录 `D:\Policy2.0\policy-booth-2` 下执行：
+## 1. 每日 Automation 标准三步闭环
 
 ```bash
-# 每日全量增量同步（采集 + 存活/下架检测 + AI 翻译门禁 + 刷新线上缓存）
-python scripts/python/eu_policy/run_daily.py
+# 第 1 步：抓取各国官方源 + 存量链接存活/下架检测 + 导出待翻译 JSON
+python -u scripts/python/eu_policy/run_daily.py --export-pending
 
-# 仅跑指定国家（示例：欧盟、英国、荷兰、法国）
-python scripts/python/eu_policy/run_daily.py --countries EU,UK,NL,FR
+# 第 2 步：若输出 PENDING_COUNT > 0，由 Automation 里的 Gemini 读取
+#          data/pending_translate.json，翻译提炼后写入 data/translated_batch.json
 
-# 仅采集不翻译 / 仅翻译队列 / 预览试跑
-python scripts/python/eu_policy/run_daily.py --collect-only
-python scripts/python/eu_policy/run_daily.py --translate-only --limit 40
-python scripts/python/eu_policy/run_daily.py --dry-run
+# 第 3 步：严格质量门禁校验 + 原子入库 Supabase + 刷新线上缓存 + 写日报
+python -u scripts/python/eu_policy/run_daily.py --import-translated
 ```
+
+若第 1 步输出 `PENDING_COUNT=0`（各国官网今日无实质更新），脚本会自动落盘同步日志并结束，零多余消耗。
 
 ## 2. 所需环境变量（仅写变量名，禁止入库明文）
 
@@ -23,9 +23,7 @@ python scripts/python/eu_policy/run_daily.py --dry-run
 |---|---|
 | `NEXT_PUBLIC_SUPABASE_URL` / `SUPABASE_URL` | Supabase 项目地址 |
 | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | 前端只读 Publishable Key |
-| `SUPABASE_SECRET_KEY`（或 `SUPABASE_SERVICE_ROLE_KEY`） | 服务端/流水线写入与缓存刷新鉴权 |
-| `DEEPSEEK_API_KEY`（或 `LLM_API_KEY`） | AI 中文翻译与结构化提炼密钥 |
-| `LLM_BASE_URL` / `LLM_MODEL` | 可选，默认 `https://api.deepseek.com` / `deepseek-chat` |
+| `SUPABASE_SECRET_KEY`（或 `SUPABASE_SERVICE_ROLE_KEY`） | 服务端/流水线写库与缓存刷新鉴权 |
 | `REVALIDATE_SECRET` | 可选，缓存刷新密钥（未配时回退 `SUPABASE_SECRET_KEY`） |
 
 ## 3. 新增国家或官方页面
@@ -37,5 +35,5 @@ python scripts/python/eu_policy/run_daily.py --dry-run
 ## 4. 自动下架与质量门禁规则
 
 - **防误杀下架**：单次超时或 5xx 仅记告警不下架；同一官方 URL 连续 3 次返回 `404` / `410`，自动标记 `status='archived', is_active=false` 并写入 `policy_revisions`。
-- **零半成品铁律**：新页面写入时为 `status='pending', translated=false`（RLS 屏蔽，前台不可见）；AI 翻译结果必须通过中文完整性与结构化 JSON 校验后才切为 `published`。
+- **零半成品铁律**：新页面写入时为 `status='pending', translated=false`（RLS 屏蔽，前台不可见）；Gemini 翻译结果必须通过中文完整性与结构化 JSON 校验后才切为 `published`。
 - **变动雷达**：已上线政策若正文指纹变化，重译时自动对比旧摘要生成 `change_summary_zh`，同步展示在 `/updates`。
