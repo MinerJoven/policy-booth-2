@@ -119,7 +119,7 @@ export default async function PoliciesPage({ searchParams }: PoliciesPageProps) 
           <FilterPanel countryCounts={stats.countryCounts} />
         </Suspense>
 
-        <div>
+        <div className="min-w-0">
           {result.data.length > 0 ? (
             <div className="grid gap-3">
               {result.data.map((policy) => (

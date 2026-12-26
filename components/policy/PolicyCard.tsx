@@ -27,7 +27,7 @@ export function PolicyCard({ policy }: PolicyCardProps) {
 
   return (
     <article
-      className={`group relative rounded-card border border-line bg-white p-4 shadow-card transition hover:-translate-y-0.5 hover:border-line-strong hover:shadow-soft ${
+      className={`group relative min-w-0 overflow-hidden rounded-card border border-line bg-white p-4 shadow-card transition hover:-translate-y-0.5 hover:border-line-strong hover:shadow-soft ${
         policy.status === "archived" ? "opacity-65" : ""
       }`}
     >

@@ -13,10 +13,13 @@ interface AuthUser {
 
 export function AuthStatusChip() {
   const [user, setUser] = useState<AuthUser | null>(null);
-  const [ready, setReady] = useState(false);
+  const [loginHref, setLoginHref] = useState(`${INDEX_PORTAL_URL}/auth`);
 
   useEffect(() => {
     let active = true;
+    if (typeof window !== "undefined") {
+      setLoginHref(`${INDEX_PORTAL_URL}/auth?next=${encodeURIComponent(window.location.href)}`);
+    }
 
     async function syncAndLoad() {
       // 1. 若从 Index 跨域跳转带有 hash session，先同步到本站服务端 cookie，再清 hash
@@ -52,8 +55,6 @@ export function AuthStatusChip() {
         }
       } catch {
         // Ignore network errors
-      } finally {
-        if (active) setReady(true);
       }
     }
 
@@ -67,15 +68,6 @@ export function AuthStatusChip() {
     await fetch("/api/auth/me", { method: "DELETE" }).catch(() => {});
     setUser(null);
     window.location.reload();
-  }
-
-  const loginHref =
-    typeof window !== "undefined"
-      ? `${INDEX_PORTAL_URL}/auth?next=${encodeURIComponent(window.location.href)}`
-      : `${INDEX_PORTAL_URL}/auth`;
-
-  if (!ready) {
-    return <div className="h-9 w-20 animate-pulse rounded-full bg-line/60" aria-hidden="true" />;
   }
 
   if (!user) {

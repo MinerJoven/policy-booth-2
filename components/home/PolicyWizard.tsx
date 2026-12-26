@@ -32,7 +32,7 @@ export function PolicyWizard({ activeCountryCodes }: PolicyWizardProps) {
   }
 
   return (
-    <section className="rounded-panel border border-line bg-white p-4 shadow-card sm:p-5">
+    <section className="overflow-hidden rounded-panel border border-line bg-white p-4 shadow-card sm:p-5">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-policy-green-soft text-policy-green">

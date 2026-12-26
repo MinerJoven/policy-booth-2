@@ -152,7 +152,7 @@ export default async function CountryLandingPage({ params }: CountryPageProps) {
               <Link
                 key={rev.id}
                 href={rev.policySlug ? `/policies/${rev.policySlug}` : `/policies?country=${upper}`}
-                className="rounded-xl border border-line bg-white/90 px-3 py-2 text-xs transition hover:border-policy-green"
+                className="block min-w-0 overflow-hidden rounded-xl border border-line bg-white/90 px-3 py-2 text-xs transition hover:border-policy-green"
               >
                 <p className="truncate font-bold text-ink">{rev.policyTitleZh}</p>
                 <p className="mt-0.5 truncate text-sub">
@@ -182,30 +182,40 @@ export default async function CountryLandingPage({ params }: CountryPageProps) {
 
         <div className="grid gap-4 lg:grid-cols-2">
           {LANDING_STAGES.map((stage) => {
-            const stagePolicies = rankedPolicies.filter((p) =>
-              (stage.categories as readonly string[]).includes(p.category)
-            );
+            const stageCats = stage.categories as readonly string[];
+            const stagePolicies = [...rankedPolicies]
+              .filter((p) => stageCats.includes(p.category))
+              .sort((a, b) => {
+                const catDiff = stageCats.indexOf(a.category) - stageCats.indexOf(b.category);
+                if (catDiff !== 0) return catDiff;
+                return rankGuideScore(b) - rankGuideScore(a);
+              });
             const featured = stagePolicies.slice(0, 4);
-            const firstCat = stage.categories[0];
+            const firstNonEmptyCat = stageCats.find(
+              (cat) => (overview.categoryCounts[cat] ?? 0) > 0
+            );
+            const stageMoreHref = firstNonEmptyCat
+              ? `/policies?country=${upper}&category=${encodeURIComponent(firstNonEmptyCat)}`
+              : `/policies?country=${upper}`;
 
             return (
               <div
                 key={stage.step}
                 id={`stage-${stage.step}`}
-                className="flex flex-col rounded-panel border border-line bg-white p-4 shadow-card sm:p-5"
+                className="flex min-w-0 flex-col overflow-hidden rounded-panel border border-line bg-white p-4 shadow-card sm:p-5"
               >
                 <div className="flex items-start justify-between gap-2 border-b border-line pb-3">
-                  <div>
+                  <div className="min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="inline-flex h-6 items-center rounded-md bg-ink px-2 text-xs font-extrabold text-white">
+                      <span className="inline-flex h-6 shrink-0 items-center rounded-md bg-ink px-2 text-xs font-extrabold text-white">
                         STEP {stage.step}
                       </span>
-                      <h3 className="text-sm font-extrabold text-ink sm:text-base">{stage.title}</h3>
+                      <h3 className="truncate text-sm font-extrabold text-ink sm:text-base">{stage.title}</h3>
                     </div>
                     <p className="mt-1 text-xs text-sub">{stage.desc}</p>
                   </div>
                   <Link
-                    href={`/policies?country=${upper}&category=${encodeURIComponent(firstCat)}`}
+                    href={stageMoreHref}
                     className="shrink-0 text-xs font-bold text-policy-blue hover:underline"
                   >
                     {stagePolicies.length} 条 →
@@ -279,7 +289,7 @@ export default async function CountryLandingPage({ params }: CountryPageProps) {
             return (
               <div
                 key={cat.value}
-                className="flex flex-col justify-between rounded-xl border border-line bg-paper/50 p-3.5"
+                className="flex min-w-0 flex-col justify-between overflow-hidden rounded-xl border border-line bg-paper/50 p-3.5"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
