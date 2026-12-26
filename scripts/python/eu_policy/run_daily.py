@@ -126,6 +126,19 @@ def export_pending_for_gemini(
 
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     PENDING_FILE.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 同步按国家分片到 data/batches/<CC>.json，便于并行翻译或大批量处理
+    batches_dir = DATA_DIR / "batches"
+    batches_dir.mkdir(parents=True, exist_ok=True)
+    for old_f in batches_dir.glob("*.json"):
+        old_f.unlink()
+    by_cc: dict[str, list[dict[str, Any]]] = {}
+    for it in items:
+        by_cc.setdefault(it["country_code"], []).append(it)
+    for cc, lst in by_cc.items():
+        (batches_dir / f"{cc}.json").write_text(
+            json.dumps(lst, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
     return items
 
 
@@ -224,14 +237,26 @@ def cmd_export_pending(args: argparse.Namespace) -> None:
 
 
 def cmd_import_translated(args: argparse.Namespace) -> None:
-    if not TRANSLATED_FILE.exists():
-        raise FileNotFoundError(f"未找到翻译结果文件: {TRANSLATED_FILE}")
-
-    raw_list = json.loads(TRANSLATED_FILE.read_text(encoding="utf-8"))
-    if isinstance(raw_list, dict) and isinstance(raw_list.get("items"), list):
-        raw_list = raw_list["items"]
-    if not isinstance(raw_list, list):
-        raise ValueError("translated_batch.json 必须是 JSON 数组（或包含 items 数组的对象）")
+    raw_list: list[Any] = []
+    if args.import_dir:
+        import_dir = Path(args.import_dir)
+        if not import_dir.exists():
+            raise FileNotFoundError(f"未找到翻译结果目录: {import_dir}")
+        for fp in sorted(import_dir.glob("*.json")):
+            chunk = json.loads(fp.read_text(encoding="utf-8"))
+            if isinstance(chunk, dict) and isinstance(chunk.get("items"), list):
+                chunk = chunk["items"]
+            if isinstance(chunk, list):
+                raw_list.extend(chunk)
+    else:
+        if not TRANSLATED_FILE.exists():
+            raise FileNotFoundError(f"未找到翻译结果文件: {TRANSLATED_FILE}")
+        loaded = json.loads(TRANSLATED_FILE.read_text(encoding="utf-8"))
+        if isinstance(loaded, dict) and isinstance(loaded.get("items"), list):
+            loaded = loaded["items"]
+        if not isinstance(loaded, list):
+            raise ValueError("translated_batch.json 必须是 JSON 数组（或包含 items 数组的对象）")
+        raw_list = loaded
 
     pending_map: dict[str, dict[str, Any]] = {}
     if PENDING_FILE.exists():
@@ -406,10 +431,11 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="欧洲政策展台每日同步流水线（原生 Gemini Automation 模式）")
     parser.add_argument("--export-pending", action="store_true", help="采集、探活下架，并导出待翻译 JSON 供 Gemini 直接翻译")
     parser.add_argument("--import-translated", action="store_true", help="校验 Gemini 写好的翻译 JSON 并原子入库 + 刷新缓存")
+    parser.add_argument("--import-dir", default="", help="可选：批量导入指定目录下的所有国家翻译 JSON")
     parser.add_argument("--use-external-llm", action="store_true", help="可选备用：使用外部 OpenAI 兼容模型翻译")
     parser.add_argument("--countries", default="", help="逗号分隔国家码，留空跑全部已启用国家")
     parser.add_argument("--skip-de-check", action="store_true", help="跳过存量德国链接存活巡检")
-    parser.add_argument("--limit", type=int, default=45, help="本轮最多导出/翻译条数")
+    parser.add_argument("--limit", type=int, default=400, help="本轮最多导出/翻译条数")
     parser.add_argument("--no-revalidate", action="store_true", help="跳过线上缓存刷新")
     parser.add_argument("--dry-run", action="store_true", help="试跑不写数据库")
     args = parser.parse_args()

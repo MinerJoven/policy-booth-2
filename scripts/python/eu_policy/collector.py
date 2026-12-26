@@ -438,7 +438,7 @@ def run_collection(
                     stats["errors"] += 1
                     print(f"  [ERR] {sk}: {exc}")
 
-                time.sleep(0.4)
+                time.sleep(0.15)
 
         # 存量德国等老记录的轻量存活巡检（HEAD 请求检测 404/410 下架，不动 Wayback）
         if check_existing_de and (not countries_filter or "DE" in countries_filter):

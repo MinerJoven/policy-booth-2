@@ -15,55 +15,523 @@
           "service_key": "eu_blue_card_directive",
           "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/legal-migration-and-integration/work/eu-blue-card_en",
           "category": "工作与蓝卡",
-          "tags": ["欧盟蓝卡", "高技能工作", "跨国流动"]
+          "tags": [
+            "欧盟蓝卡",
+            "高技能工作",
+            "跨国流动"
+          ]
         },
         {
           "service_key": "eu_youreurope_residence",
           "url": "https://europa.eu/youreurope/citizens/residence/documents-formalities/registering-residence/index_en.htm",
           "category": "居留与签证",
-          "tags": ["居留登记", "欧盟居留", "搬迁"]
+          "tags": [
+            "居留登记",
+            "欧盟居留",
+            "搬迁"
+          ]
         },
         {
           "service_key": "eu_youreurope_family_noneu",
           "url": "https://europa.eu/youreurope/citizens/residence/family-residence-rights/non-eu-wife-husband-children/index_en.htm",
           "category": "家庭与福利",
-          "tags": ["非欧盟家属", "家庭团聚", "配偶居留"]
+          "tags": [
+            "非欧盟家属",
+            "家庭团聚",
+            "配偶居留"
+          ]
         },
         {
           "service_key": "eu_youreurope_work_abroad",
           "url": "https://europa.eu/youreurope/citizens/work/work-abroad/index_en.htm",
           "category": "工作与蓝卡",
-          "tags": ["跨国就业", "工作许可", "劳工权益"]
+          "tags": [
+            "跨国就业",
+            "工作许可",
+            "劳工权益"
+          ]
         },
         {
           "service_key": "eu_youreurope_income_tax",
           "url": "https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm",
           "category": "税务与社保",
-          "tags": ["税务居民", "双重征税", "个税"]
+          "tags": [
+            "税务居民",
+            "双重征税",
+            "个税"
+          ]
         },
         {
           "service_key": "eu_youreurope_pensions",
           "url": "https://europa.eu/youreurope/citizens/work/retire-abroad/state-pensions-abroad/index_en.htm",
           "category": "税务与社保",
-          "tags": ["养老金", "跨国社保", "退休"]
+          "tags": [
+            "养老金",
+            "跨国社保",
+            "退休"
+          ]
         },
         {
           "service_key": "eu_youreurope_university",
           "url": "https://europa.eu/youreurope/citizens/education/university/admission-entry-conditions/index_en.htm",
           "category": "留学与大学",
-          "tags": ["高校申请", "学历互认", "欧盟留学"]
+          "tags": [
+            "高校申请",
+            "学历互认",
+            "欧盟留学"
+          ]
         },
         {
           "service_key": "eu_youreurope_health",
           "url": "https://europa.eu/youreurope/citizens/health/unplanned-healthcare/temporary-stays/index_en.htm",
           "category": "医保与保险",
-          "tags": ["医保", "EHIC", "跨国就医"]
+          "tags": [
+            "医保",
+            "EHIC",
+            "跨国就医"
+          ]
         },
         {
           "service_key": "eu_youreurope_driving_licence",
           "url": "https://europa.eu/youreurope/citizens/vehicles/driving-licence/driving-licence-exchange-recognition/index_en.htm",
           "category": "交通与驾照",
-          "tags": ["驾照互认", "驾照更换", "欧盟出行"]
+          "tags": [
+            "驾照互认",
+            "驾照更换",
+            "欧盟出行"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_commercia_b653ed",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/commercial-guarantee-durability/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_contract_436799",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/contract-information/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_energy_la_dc7063",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/energy-labels/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_guarantee_1a0d03",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/guarantees/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_index_en_c2a533",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_pricing_p_0c84fc",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_product_s_06d52c",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/product-safety/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_returns_i_3f34e9",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_shipping_2049cc",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shipping-delivery/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_shopping_5005e7",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/shopping-consumer-rights/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_consumers_shopping_vat_index_4c8026",
+          "url": "https://europa.eu/youreurope/citizens/consumers/shopping/vat/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_researchers_index_e70e5c",
+          "url": "https://europa.eu/youreurope/citizens/education/researchers/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_researchers_jobs_i_d2451d",
+          "url": "https://europa.eu/youreurope/citizens/education/researchers/jobs/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_researchers_tax_in_1b3cf6",
+          "url": "https://europa.eu/youreurope/citizens/education/researchers/tax/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_school_enrol_index_19b045",
+          "url": "https://europa.eu/youreurope/citizens/education/school/enrol/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_school_index_en_ht_7ab666",
+          "url": "https://europa.eu/youreurope/citizens/education/school/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_school_partner_ind_22b63a",
+          "url": "https://europa.eu/youreurope/citizens/education/school/partner/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_traineeships_finan_c92bf8",
+          "url": "https://europa.eu/youreurope/citizens/education/traineeships/financial/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_traineeships_index_0fefb5",
+          "url": "https://europa.eu/youreurope/citizens/education/traineeships/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_university_fees_an_e53198",
+          "url": "https://europa.eu/youreurope/citizens/education/university/fees-and-financial-help/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_university_index_e_ec21ca",
+          "url": "https://europa.eu/youreurope/citizens/education/university/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_university_recogni_3e0bce",
+          "url": "https://europa.eu/youreurope/citizens/education/university/recognition/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_university_study_a_eef4a7",
+          "url": "https://europa.eu/youreurope/citizens/education/university/study-abroad/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_university_working_2c1348",
+          "url": "https://europa.eu/youreurope/citizens/education/university/working-while-studying/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_volunteering_index_7a789f",
+          "url": "https://europa.eu/youreurope/citizens/education/volunteering/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_education_volunteering_where_695776",
+          "url": "https://europa.eu/youreurope/citizens/education/volunteering/where-to-start/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_children_abduction_in_2110a8",
+          "url": "https://europa.eu/youreurope/citizens/family/children/abduction/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_children_adoption_ind_5ac3dc",
+          "url": "https://europa.eu/youreurope/citizens/family/children/adoption/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_children_index_en_htm_911176",
+          "url": "https://europa.eu/youreurope/citizens/family/children/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_children_parental_res_efdbf4",
+          "url": "https://europa.eu/youreurope/citizens/family/children/parental-responsibility/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_children_rules_on_sur_3c5e9a",
+          "url": "https://europa.eu/youreurope/citizens/family/children/rules-on-surrogacy/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_de_facto_union_1405b0",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/de-facto-unions/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_divorce_separa_12f3f8",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/divorce-separation/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_getting_public_a2293d",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/getting-public-documents-accepted/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_index_en_htm_df0878",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_maintenance_in_abbe25",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/maintenance/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_marriage_index_b7c85f",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/marriage/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_property_regim_7faa4a",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/property-regimes-international-couples/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_couple_registered_par_4af731",
+          "url": "https://europa.eu/youreurope/citizens/family/couple/registered-partners/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_inheritances_death_re_5bb856",
+          "url": "https://europa.eu/youreurope/citizens/family/inheritances/death-repatriation/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_inheritances_index_en_69609d",
+          "url": "https://europa.eu/youreurope/citizens/family/inheritances/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_inheritances_managing_69eef8",
+          "url": "https://europa.eu/youreurope/citizens/family/inheritances/managing-inheritance/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_family_inheritances_planning_ff50c0",
+          "url": "https://europa.eu/youreurope/citizens/family/inheritances/planning-inheritance/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_health_planned_healthcare_ge_d10cb4",
+          "url": "https://europa.eu/youreurope/citizens/health/planned-healthcare/get-more-info/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_health_planned_healthcare_in_d7a280",
+          "url": "https://europa.eu/youreurope/citizens/health/planned-healthcare/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_health_planned_healthcare_ri_46b221",
+          "url": "https://europa.eu/youreurope/citizens/health/planned-healthcare/right-to-treatment/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_health_prescription_medicine_3f0421",
+          "url": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/buying-medicines-online/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_health_prescription_medicine_ddda96",
+          "url": "https://europa.eu/youreurope/citizens/health/prescription-medicine-abroad/expenses-reimbursements/index_en.htm",
+          "category": "入籍与长期居留",
+          "tags": [
+            "欧盟官方",
+            "Your Europe"
+          ]
         }
       ]
     },
@@ -81,70 +549,890 @@
           "api_path": "/skilled-worker-visa",
           "url": "https://www.gov.uk/skilled-worker-visa",
           "category": "工作与蓝卡",
-          "tags": ["英国工签", "Skilled Worker", "雇主担保"]
+          "tags": [
+            "英国工签",
+            "Skilled Worker",
+            "雇主担保"
+          ]
         },
         {
           "service_key": "uk_gov_student_visa",
           "api_path": "/student-visa",
           "url": "https://www.gov.uk/student-visa",
           "category": "留学与大学",
-          "tags": ["英国学签", "CAS", "留学生"]
+          "tags": [
+            "英国学签",
+            "CAS",
+            "留学生"
+          ]
         },
         {
           "service_key": "uk_gov_graduate_visa",
           "api_path": "/graduate-visa",
           "url": "https://www.gov.uk/graduate-visa",
           "category": "工作与蓝卡",
-          "tags": ["PSW", "毕业生签证", "留英求职"]
+          "tags": [
+            "PSW",
+            "毕业生签证",
+            "留英求职"
+          ]
         },
         {
           "service_key": "uk_gov_global_talent",
           "api_path": "/global-talent",
           "url": "https://www.gov.uk/global-talent",
           "category": "工作与蓝卡",
-          "tags": ["Global Talent", "杰出人才", "科技与学术"]
+          "tags": [
+            "Global Talent",
+            "杰出人才",
+            "科技与学术"
+          ]
         },
         {
           "service_key": "uk_gov_family_visa",
           "api_path": "/uk-family-visa",
           "url": "https://www.gov.uk/uk-family-visa",
           "category": "家庭与福利",
-          "tags": ["配偶签", "家庭团聚", "英国签证"]
+          "tags": [
+            "配偶签",
+            "家庭团聚",
+            "英国签证"
+          ]
         },
         {
           "service_key": "uk_gov_ilr",
           "api_path": "/indefinite-leave-to-remain",
           "url": "https://www.gov.uk/indefinite-leave-to-remain",
           "category": "入籍与长期居留",
-          "tags": ["ILR", "英国永居", "长期居留"]
+          "tags": [
+            "ILR",
+            "英国永居",
+            "长期居留"
+          ]
         },
         {
           "service_key": "uk_gov_citizenship_ilr",
           "api_path": "/apply-citizenship-indefinite-leave-to-remain",
           "url": "https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain",
           "category": "入籍与长期居留",
-          "tags": ["英国入籍", "公民申请", "Life in the UK"]
+          "tags": [
+            "英国入籍",
+            "公民申请",
+            "Life in the UK"
+          ]
         },
         {
           "service_key": "uk_gov_ihs_healthcare",
           "api_path": "/healthcare-immigration-application",
           "url": "https://www.gov.uk/healthcare-immigration-application",
           "category": "医保与保险",
-          "tags": ["IHS", "NHS医疗附加费", "英国医保"]
+          "tags": [
+            "IHS",
+            "NHS医疗附加费",
+            "英国医保"
+          ]
         },
         {
           "service_key": "uk_gov_evisa",
           "api_path": "/evisa",
           "url": "https://www.gov.uk/evisa",
           "category": "居留与签证",
-          "tags": ["eVisa", "电子签证", "UKVI账户"]
+          "tags": [
+            "eVisa",
+            "电子签证",
+            "UKVI账户"
+          ]
         },
         {
           "service_key": "uk_gov_standard_visitor",
           "api_path": "/standard-visitor",
           "url": "https://www.gov.uk/standard-visitor",
           "category": "居留与签证",
-          "tags": ["旅游签", "探亲访友", "商务访问"]
+          "tags": [
+            "旅游签",
+            "探亲访友",
+            "商务访问"
+          ]
+        },
+        {
+          "service_key": "uk_gov_eta_c4526b",
+          "api_path": "/eta",
+          "url": "https://www.gov.uk/eta",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_prove_right_to_work_e05bac",
+          "api_path": "/prove-right-to-work",
+          "url": "https://www.gov.uk/prove-right-to-work",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_life_in_the_uk_test_eca966",
+          "api_path": "/life-in-the-uk-test",
+          "url": "https://www.gov.uk/life-in-the-uk-test",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_to_come_to_the_uk_8261a3",
+          "api_path": "/apply-to-come-to-the-uk",
+          "url": "https://www.gov.uk/apply-to-come-to-the-uk",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_right_of_abode_18360c",
+          "api_path": "/right-of-abode",
+          "url": "https://www.gov.uk/right-of-abode",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_prove_right_to_rent_e7f78f",
+          "api_path": "/prove-right-to-rent",
+          "url": "https://www.gov.uk/prove-right-to-rent",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_faster_decision_visa_settlement_4636ac",
+          "api_path": "/faster-decision-visa-settlement",
+          "url": "https://www.gov.uk/faster-decision-visa-settlement",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_health_care_worker_visa_27cf12",
+          "api_path": "/health-care-worker-visa",
+          "url": "https://www.gov.uk/health-care-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_indefinite_leave_to_remain_tier_2_t2_skilled_wor_3cedf5",
+          "api_path": "/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+          "url": "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_cancel_visa_10d3d9",
+          "api_path": "/cancel-visa",
+          "url": "https://www.gov.uk/cancel-visa",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_tb_test_visa_01059c",
+          "api_path": "/tb-test-visa",
+          "url": "https://www.gov.uk/tb-test-visa",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_transit_visa_38c9d3",
+          "api_path": "/transit-visa",
+          "url": "https://www.gov.uk/transit-visa",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_uk_border_control_050648",
+          "api_path": "/uk-border-control",
+          "url": "https://www.gov.uk/uk-border-control",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_immigration_health_surcharge_refund_f3b691",
+          "api_path": "/apply-immigration-health-surcharge-refund",
+          "url": "https://www.gov.uk/apply-immigration-health-surcharge-refund",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_english_language_e55284",
+          "api_path": "/english-language",
+          "url": "https://www.gov.uk/english-language",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_types_of_british_nationality_f9bc52",
+          "api_path": "/types-of-british-nationality",
+          "url": "https://www.gov.uk/types-of-british-nationality",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_citizenship_british_parent_1af60d",
+          "api_path": "/apply-citizenship-british-parent",
+          "url": "https://www.gov.uk/apply-citizenship-british-parent",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_uk_visa_sponsorship_employers_011559",
+          "api_path": "/uk-visa-sponsorship-employers",
+          "url": "https://www.gov.uk/uk-visa-sponsorship-employers",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_home_office_travel_document_e44bd6",
+          "api_path": "/apply-home-office-travel-document",
+          "url": "https://www.gov.uk/apply-home-office-travel-document",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_youth_mobility_80bd66",
+          "api_path": "/youth-mobility",
+          "url": "https://www.gov.uk/youth-mobility",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_uk_residence_card_635a4d",
+          "api_path": "/uk-residence-card",
+          "url": "https://www.gov.uk/uk-residence-card",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_change_circumstances_visa_brp_7ac07e",
+          "api_path": "/change-circumstances-visa-brp",
+          "url": "https://www.gov.uk/change-circumstances-visa-brp",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_long_residence_3b3070",
+          "api_path": "/long-residence",
+          "url": "https://www.gov.uk/long-residence",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_family_permit_82cd33",
+          "api_path": "/family-permit",
+          "url": "https://www.gov.uk/family-permit",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_indefinite_leave_to_remain_family_e58411",
+          "api_path": "/indefinite-leave-to-remain-family",
+          "url": "https://www.gov.uk/indefinite-leave-to-remain-family",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_visas_when_you_separate_or_divorce_712977",
+          "api_path": "/visas-when-you-separate-or-divorce",
+          "url": "https://www.gov.uk/visas-when-you-separate-or-divorce",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_log_in_register_hmrc_online_services_6a5383",
+          "api_path": "/log-in-register-hmrc-online-services",
+          "url": "https://www.gov.uk/log-in-register-hmrc-online-services",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_self_assessment_tax_returns_6e8930",
+          "api_path": "/self-assessment-tax-returns",
+          "url": "https://www.gov.uk/self-assessment-tax-returns",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_tax_free_childcare_ddd1b8",
+          "api_path": "/tax-free-childcare",
+          "url": "https://www.gov.uk/tax-free-childcare",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_pay_self_assessment_tax_bill_4558fd",
+          "api_path": "/pay-self-assessment-tax-bill",
+          "url": "https://www.gov.uk/pay-self-assessment-tax-bill",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_child_benefit_8638a6",
+          "api_path": "/child-benefit",
+          "url": "https://www.gov.uk/child-benefit",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_tax_codes_62a1f2",
+          "api_path": "/tax-codes",
+          "url": "https://www.gov.uk/tax-codes",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_repaying_your_student_loan_cea737",
+          "api_path": "/repaying-your-student-loan",
+          "url": "https://www.gov.uk/repaying-your-student-loan",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_pay_paye_tax_53e28a",
+          "api_path": "/pay-paye-tax",
+          "url": "https://www.gov.uk/pay-paye-tax",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_paye_online_963694",
+          "api_path": "/paye-online",
+          "url": "https://www.gov.uk/paye-online",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_income_tax_rates_5cbb1b",
+          "api_path": "/income-tax-rates",
+          "url": "https://www.gov.uk/income-tax-rates",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_national_insurance_number_7b7f92",
+          "api_path": "/apply-national-insurance-number",
+          "url": "https://www.gov.uk/apply-national-insurance-number",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_child_benefit_payment_dates_a0ca77",
+          "api_path": "/child-benefit-payment-dates",
+          "url": "https://www.gov.uk/child-benefit-payment-dates",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_understand_self_assessment_bill_d082b2",
+          "api_path": "/understand-self-assessment-bill",
+          "url": "https://www.gov.uk/understand-self-assessment-bill",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_child_benefit_tax_charge_c6e5e0",
+          "api_path": "/child-benefit-tax-charge",
+          "url": "https://www.gov.uk/child-benefit-tax-charge",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_government_authorised_exchange_f6c871",
+          "api_path": "/government-authorised-exchange",
+          "url": "https://www.gov.uk/government-authorised-exchange",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_marriage_visa_950f46",
+          "api_path": "/marriage-visa",
+          "url": "https://www.gov.uk/marriage-visa",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_citizenship_spouse_47ecd3",
+          "api_path": "/apply-citizenship-spouse",
+          "url": "https://www.gov.uk/apply-citizenship-spouse",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_innovator_founder_visa_7a550c",
+          "api_path": "/innovator-founder-visa",
+          "url": "https://www.gov.uk/innovator-founder-visa",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_ask_for_a_visa_administrative_review_cb9e56",
+          "api_path": "/ask-for-a-visa-administrative-review",
+          "url": "https://www.gov.uk/ask-for-a-visa-administrative-review",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_global_talent_researcher_academic_4bb921",
+          "api_path": "/global-talent-researcher-academic",
+          "url": "https://www.gov.uk/global-talent-researcher-academic",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_citizenship_born_uk_9d94d2",
+          "api_path": "/apply-citizenship-born-uk",
+          "url": "https://www.gov.uk/apply-citizenship-born-uk",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_ancestry_visa_a1cdb7",
+          "api_path": "/ancestry-visa",
+          "url": "https://www.gov.uk/ancestry-visa",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_senior_specialist_worker_visa_b73dae",
+          "api_path": "/senior-specialist-worker-visa",
+          "url": "https://www.gov.uk/senior-specialist-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_indefinite_leave_to_remain_private_life_435ace",
+          "api_path": "/apply-indefinite-leave-to-remain-private-life",
+          "url": "https://www.gov.uk/apply-indefinite-leave-to-remain-private-life",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_global_talent_digital_technology_b597d4",
+          "api_path": "/global-talent-digital-technology",
+          "url": "https://www.gov.uk/global-talent-digital-technology",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_temporary_worker_charity_worker_visa_5503a7",
+          "api_path": "/temporary-worker-charity-worker-visa",
+          "url": "https://www.gov.uk/temporary-worker-charity-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_visa_to_study_english_2a8a8d",
+          "api_path": "/visa-to-study-english",
+          "url": "https://www.gov.uk/visa-to-study-english",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_child_study_visa_6f823a",
+          "api_path": "/child-study-visa",
+          "url": "https://www.gov.uk/child-study-visa",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_registered_traveller_035d26",
+          "api_path": "/registered-traveller",
+          "url": "https://www.gov.uk/registered-traveller",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_visas_and_immigration_service_and_support_centre_751ee7",
+          "api_path": "/visas-and-immigration-service-and-support-centres",
+          "url": "https://www.gov.uk/visas-and-immigration-service-and-support-centres",
+          "category": "居留与签证",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_global_talent_arts_culture_a4e3c5",
+          "api_path": "/global-talent-arts-culture",
+          "url": "https://www.gov.uk/global-talent-arts-culture",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_indefinite_leave_to_remain_business_investor_glo_f7771c",
+          "api_path": "/indefinite-leave-to-remain-business-investor-global-talent",
+          "url": "https://www.gov.uk/indefinite-leave-to-remain-business-investor-global-talent",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_overseas_domestic_worker_visa_24a0ab",
+          "api_path": "/overseas-domestic-worker-visa",
+          "url": "https://www.gov.uk/overseas-domestic-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_creative_worker_visa_93f948",
+          "api_path": "/creative-worker-visa",
+          "url": "https://www.gov.uk/creative-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_check_tenant_right_to_rent_documents_cd32fa",
+          "api_path": "/check-tenant-right-to-rent-documents",
+          "url": "https://www.gov.uk/check-tenant-right-to-rent-documents",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_scale_up_worker_visa_eadf28",
+          "api_path": "/scale-up-worker-visa",
+          "url": "https://www.gov.uk/scale-up-worker-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_apply_as_child_to_join_or_stay_with_close_relati_8ea280",
+          "api_path": "/apply-as-child-to-join-or-stay-with-close-relative",
+          "url": "https://www.gov.uk/apply-as-child-to-join-or-stay-with-close-relative",
+          "category": "入籍与长期居留",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_report_and_pay_your_capital_gains_tax_550d21",
+          "api_path": "/report-and-pay-your-capital-gains-tax",
+          "url": "https://www.gov.uk/report-and-pay-your-capital-gains-tax",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_tax_relief_for_employees_acc920",
+          "api_path": "/tax-relief-for-employees",
+          "url": "https://www.gov.uk/tax-relief-for-employees",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_report_changes_child_benefit_67068f",
+          "api_path": "/report-changes-child-benefit",
+          "url": "https://www.gov.uk/report-changes-child-benefit",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_marriage_allowance_a242d2",
+          "api_path": "/marriage-allowance",
+          "url": "https://www.gov.uk/marriage-allowance",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_capital_gains_tax_949ec8",
+          "api_path": "/capital-gains-tax",
+          "url": "https://www.gov.uk/capital-gains-tax",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_national_insurance_credits_5acc2e",
+          "api_path": "/national-insurance-credits",
+          "url": "https://www.gov.uk/national-insurance-credits",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_help_with_childcare_costs_e9e8fb",
+          "api_path": "/help-with-childcare-costs",
+          "url": "https://www.gov.uk/help-with-childcare-costs",
+          "category": "家庭与福利",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_voluntary_national_insurance_contributions_b8cdc1",
+          "api_path": "/voluntary-national-insurance-contributions",
+          "url": "https://www.gov.uk/voluntary-national-insurance-contributions",
+          "category": "工作与蓝卡",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_understand_simple_assessment_dcd453",
+          "api_path": "/understand-simple-assessment",
+          "url": "https://www.gov.uk/understand-simple-assessment",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_national_insurance_2273e0",
+          "api_path": "/national-insurance",
+          "url": "https://www.gov.uk/national-insurance",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_company_tax_returns_1e2135",
+          "api_path": "/company-tax-returns",
+          "url": "https://www.gov.uk/company-tax-returns",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_income_tax_07c9cc",
+          "api_path": "/income-tax",
+          "url": "https://www.gov.uk/income-tax",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_national_insurance_rates_letters_7928f3",
+          "api_path": "/national-insurance-rates-letters",
+          "url": "https://www.gov.uk/national-insurance-rates-letters",
+          "category": "税务与社保",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_change_address_driving_licence_6731dc",
+          "api_path": "/change-address-driving-licence",
+          "url": "https://www.gov.uk/change-address-driving-licence",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
+        },
+        {
+          "service_key": "uk_gov_change_address_v5c_f9ebda",
+          "api_path": "/change-address-v5c",
+          "url": "https://www.gov.uk/change-address-v5c",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ]
         }
       ]
     },
@@ -161,68 +1449,553 @@
           "service_key": "nl_ind_highly_skilled_migrant",
           "url": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant",
           "category": "工作与蓝卡",
-          "tags": ["高技术移民", "HSM", "荷兰工签"]
+          "tags": [
+            "高技术移民",
+            "HSM",
+            "荷兰工签"
+          ]
         },
         {
           "service_key": "nl_ind_eu_blue_card",
           "url": "https://ind.nl/en/residence-permits/work/european-blue-card-residence-permit",
           "category": "工作与蓝卡",
-          "tags": ["欧盟蓝卡", "荷兰工作", "高薪工签"]
+          "tags": [
+            "欧盟蓝卡",
+            "荷兰工作",
+            "高薪工签"
+          ]
         },
         {
           "service_key": "nl_ind_orientation_year",
           "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year",
           "category": "工作与蓝卡",
-          "tags": ["Zoekjaar", "找工作签", "毕业生留荷"]
+          "tags": [
+            "Zoekjaar",
+            "找工作签",
+            "毕业生留荷"
+          ]
         },
         {
           "service_key": "nl_ind_student_university",
           "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education",
           "category": "留学与大学",
-          "tags": ["荷兰学签", "大学居留", "留学生"]
+          "tags": [
+            "荷兰学签",
+            "大学居留",
+            "留学生"
+          ]
         },
         {
           "service_key": "nl_ind_partner_family",
           "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner",
           "category": "家庭与福利",
-          "tags": ["伴侣团聚", "配偶签", "MVV"]
+          "tags": [
+            "伴侣团聚",
+            "配偶签",
+            "MVV"
+          ]
         },
         {
           "service_key": "nl_ind_long_term_eu",
           "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/apply-for-a-residence-permit-for-long-term-eu-residents",
           "category": "入籍与长期居留",
-          "tags": ["荷兰永居", "欧盟长居", "融入考试"]
+          "tags": [
+            "荷兰永居",
+            "欧盟长居",
+            "融入考试"
+          ]
         },
         {
           "service_key": "nl_ind_naturalisation",
           "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-naturalisation",
           "category": "入籍与长期居留",
-          "tags": ["荷兰入籍", "归化", "国籍"]
+          "tags": [
+            "荷兰入籍",
+            "归化",
+            "国籍"
+          ]
         },
         {
           "service_key": "nl_ind_startup",
           "url": "https://ind.nl/en/residence-permits/work/start-up",
           "category": "工作与蓝卡",
-          "tags": ["创业签证", "Start-up", "自雇"]
+          "tags": [
+            "创业签证",
+            "Start-up",
+            "自雇"
+          ]
         },
         {
           "service_key": "nl_gov_30_percent_ruling",
           "url": "https://www.government.nl/topics/income-tax/shortening-30-percent-ruling",
           "publisher": "Government of the Netherlands",
           "category": "税务与社保",
-          "tags": ["30% Ruling", "外籍退税", "荷兰个税"]
+          "tags": [
+            "30% Ruling",
+            "外籍退税",
+            "荷兰个税"
+          ]
         },
         {
           "service_key": "nl_ind_income_requirements",
           "url": "https://ind.nl/en/required-amounts-income-requirements",
           "category": "工作与蓝卡",
-          "tags": ["薪资门槛", "高技术移民", "资金证明"]
+          "tags": [
+            "薪资门槛",
+            "高技术移民",
+            "资金证明"
+          ]
         },
         {
           "service_key": "nl_ind_application_fees",
           "url": "https://ind.nl/en/fees-costs-of-an-application",
           "category": "居留与签证",
-          "tags": ["官方签证费", "居留费用", "IND收费"]
+          "tags": [
+            "官方签证费",
+            "居留费用",
+            "IND收费"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_becoming_a_dutch_national_a_affe3f",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-abroad",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_becoming_a_dutch_national_t_2f0368",
+          "url": "https://ind.nl/en/dutch-citizenship/becoming-a-dutch-national-through-option",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_civic_integration_for_natur_e61371",
+          "url": "https://ind.nl/en/dutch-citizenship/civic-integration-for-naturalisation",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_dual_nationality_f86f1a",
+          "url": "https://ind.nl/en/dutch-citizenship/dual-nationality",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_dutch_citizen_by_birth_ackn_2e9fd2",
+          "url": "https://ind.nl/en/dutch-citizenship/dutch-citizen-by-birth-acknowledgment-or-adoption",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_losing_dutch_nationality_57299b",
+          "url": "https://ind.nl/en/dutch-citizenship/losing-dutch-nationality",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_dutch_citizenship_regaining_dutch_citizenship_9f3fef",
+          "url": "https://ind.nl/en/dutch-citizenship/regaining-dutch-citizenship",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_living_in_the_netherlands_with_a_residence_pe_88891d",
+          "url": "https://ind.nl/en/living-in-the-netherlands-with-a-residence-permit/civic-integration-for-more-secure-residence-permit",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_living_in_the_netherlands_with_a_residence_pe_b54255",
+          "url": "https://ind.nl/en/living-in-the-netherlands-with-a-residence-permit/living-in-the-netherlands",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_living_in_the_netherlands_with_a_residence_pe_b138fa",
+          "url": "https://ind.nl/en/living-in-the-netherlands-with-a-residence-permit/main-residency",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_living_in_the_netherlands_with_a_residence_pe_762428",
+          "url": "https://ind.nl/en/living-in-the-netherlands-with-a-residence-permit/travelling-with-a-residence-permit-and-a-return-visa",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_fed2c1",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-child-born-in-the-netherlands",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_b398cc",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-foster-child",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_4eca29",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-minor-child-to-stay-with-parent",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_97554c",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/check-the-requirements",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_155b91",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/collect-the-residence-permit",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_7bbf0b",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/extend-the-residence-permit",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_096c54",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/find-out-what-the-decision-means",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_ef27f4",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/residence-permit-rights-and-obligations",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_3089e2",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/steps-in-the-application-process",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_2fc603",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/submit-application-and-pay-the-fees",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_41c8c7",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/view-required-documents",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_0fe7a6",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-permit-for-partner/wait-for-the-decision",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_residenc_49c666",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/residence-with-your-minor-dutch-child-chavez",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_family_and_partner_verifica_b082cf",
+          "url": "https://ind.nl/en/residence-permits/family-and-partner/verification-against-eu-law-for-union-citizen-family-members",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_long_term_eu_residency_comi_d1afd5",
+          "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/coming-to-the-netherlands-as-a-long-term-eu-resident",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_long_term_eu_residency_resi_db0051",
+          "url": "https://ind.nl/en/residence-permits/long-term-eu-residency/residence-permit-economically-inactive-long-term-eu-resident",
+          "category": "入籍与长期居留",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_study_intra_eu_mobility_stu_704864",
+          "url": "https://ind.nl/en/residence-permits/study/intra-eu-mobility-student-directive-eu-2016801",
+          "category": "留学与大学",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_study_pilot_to_complete_las_9acede",
+          "url": "https://ind.nl/en/residence-permits/study/pilot-to-complete-last-year-of-vocational-training-in-the-netherlands",
+          "category": "留学与大学",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_study_student_residence_per_538e62",
+          "url": "https://ind.nl/en/residence-permits/study/student-residence-permit-secondary-or-vocational-education",
+          "category": "留学与大学",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_apply_for_recognition_e8583a",
+          "url": "https://ind.nl/en/residence-permits/work/apply-for-recognition-as-sponsor",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_cross_border_worker_936889",
+          "url": "https://ind.nl/en/residence-permits/work/cross-border-worker",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_directive_eu_2016801_s_d9bd99",
+          "url": "https://ind.nl/en/residence-permits/work/directive-eu-2016801-short-term-mobility-of-researchers",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_employing_a_foreign_na_e34d62",
+          "url": "https://ind.nl/en/residence-permits/work/employing-a-foreign-national",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_intern_or_apprentice_i_09c139",
+          "url": "https://ind.nl/en/residence-permits/work/intern-or-apprentice-in-the-netherlands",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_international_trade_re_902d01",
+          "url": "https://ind.nl/en/residence-permits/work/international-trade-regulation",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_intra_corporate_transf_366aa9",
+          "url": "https://ind.nl/en/residence-permits/work/intra-corporate-transferee-residence-permit-directive-201466eu",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_paid_employment_reside_b1bbe4",
+          "url": "https://ind.nl/en/residence-permits/work/paid-employment-residence-permit-only",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_cross_bf3ecc",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-cross-border-service-provider",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_for_e_a063c9",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-essential-start-up-personnel",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_for_s_7a32bb",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-seasonal-work",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_for_w_0cb92c",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-for-work-experience-under-eu-programme",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_resea_213023",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-researcher-directive-eu-2016801",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_residence_permit_self_d4cee7",
+          "url": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_residence_permits_work_single_permit_gvva_dcecfe",
+          "url": "https://ind.nl/en/residence-permits/work/single-permit-gvva",
+          "category": "工作与蓝卡",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_short_stay_change_schengen_visa_from_single_e_874c62",
+          "url": "https://ind.nl/en/short-stay/change-schengen-visa-from-single-entry-to-multiple-entry",
+          "category": "居留与签证",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_short_stay_extend_schengen_visa_or_visa_exemp_96af93",
+          "url": "https://ind.nl/en/short-stay/extend-schengen-visa-or-visa-exempt-term",
+          "category": "居留与签证",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_short_stay_object_to_decision_on_schengen_or_9aa4e7",
+          "url": "https://ind.nl/en/short-stay/object-to-decision-on-schengen-or-transit-visa",
+          "category": "居留与签证",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
+        },
+        {
+          "service_key": "nl_ind_en_short_stay_short_stay_holiday_or_business_vis_3c52ce",
+          "url": "https://ind.nl/en/short-stay/short-stay-holiday-or-business-visa",
+          "category": "居留与签证",
+          "tags": [
+            "荷兰官方",
+            "IND"
+          ]
         }
       ]
     },
@@ -239,49 +2012,693 @@
           "service_key": "fr_sp_student_permit",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
           "category": "留学与大学",
-          "tags": ["法国学签", "学生长居", "Titre de séjour"]
+          "tags": [
+            "法国学签",
+            "学生长居",
+            "Titre de séjour"
+          ]
         },
         {
           "service_key": "fr_sp_passeport_talent",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
           "category": "工作与蓝卡",
-          "tags": ["人才护照", "Passeport Talent", "欧盟蓝卡"]
+          "tags": [
+            "人才护照",
+            "Passeport Talent",
+            "欧盟蓝卡"
+          ]
         },
         {
           "service_key": "fr_sp_work_authorization",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898",
           "category": "工作与蓝卡",
-          "tags": ["法国工签", "工作许可", "Salarié"]
+          "tags": [
+            "法国工签",
+            "工作许可",
+            "Salarié"
+          ]
         },
         {
           "service_key": "fr_sp_resident_card_10y",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2208",
           "category": "入籍与长期居留",
-          "tags": ["十年长居", "Carte de résident", "法国永居"]
+          "tags": [
+            "十年长居",
+            "Carte de résident",
+            "法国永居"
+          ]
         },
         {
           "service_key": "fr_sp_naturalisation",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213",
           "category": "入籍与长期居留",
-          "tags": ["法国入籍", "Naturalisation", "法籍申请"]
+          "tags": [
+            "法国入籍",
+            "Naturalisation",
+            "法籍申请"
+          ]
         },
         {
           "service_key": "fr_sp_family_reunification",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11166",
           "category": "家庭与福利",
-          "tags": ["家庭团聚", "Regroupement familial", "家属签证"]
+          "tags": [
+            "家庭团聚",
+            "Regroupement familial",
+            "家属签证"
+          ]
         },
         {
           "service_key": "fr_sp_caf_housing_aid",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006",
           "category": "家庭与福利",
-          "tags": ["CAF房补", "APL", "租房补贴"]
+          "tags": [
+            "CAF房补",
+            "APL",
+            "租房补贴"
+          ]
         },
         {
           "service_key": "fr_sp_driving_licence_exchange",
           "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460",
           "category": "交通与驾照",
-          "tags": ["法国换驾照", "ANTS", "非欧盟驾照"]
+          "tags": [
+            "法国换驾照",
+            "ANTS",
+            "非欧盟驾照"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f14128",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14128",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17556",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17556",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16225",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16225",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16123",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16123",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f15913",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15913",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17904",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17904",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16507",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2209",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35795",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35795",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35799",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35799",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35792",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35792",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f21516",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21516",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f13512",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13512",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2651",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2651",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2191",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16146",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f39104",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39104",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16162",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16162",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2733",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2733",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2728",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2736",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2736",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16053",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16053",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2713",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17450",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17450",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f3100",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3100",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2726",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2726",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33430",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33430",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33800",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33800",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f295",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F295",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f3070",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3070",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f13132",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13132",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1280",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1280",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f31864",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31864",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32384",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32384",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33952",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33952",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f302",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2710",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2710",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17359",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f11201",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11201",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17336",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17336",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17335",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17335",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2215",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2215",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2257",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2257",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f3137",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3137",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35796",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35796",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f17319",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2190",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2190",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f11144",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11144",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2672",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2672",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32514",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32514",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f16189",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16189",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f21921",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921",
+          "category": "居留与签证",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2229",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34840",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34840",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33683",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33683",
+          "category": "工作与蓝卡",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f31919",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31919",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f3071",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3071",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2214",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2214",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f3073",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3073",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32827",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32827",
+          "category": "入籍与长期居留",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32037",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32037",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1563",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1563",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33173",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33173",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f10793",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10793",
+          "category": "家庭与福利",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f369",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F369",
+          "category": "税务与社保",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f358",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F358",
+          "category": "税务与社保",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f388",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F388",
+          "category": "税务与社保",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f2633",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2633",
+          "category": "税务与社保",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
         }
       ]
     },
@@ -299,19 +2716,418 @@
           "service_key": "ch_chch_working_in_switzerland",
           "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/working-in-switzerland/",
           "category": "工作与蓝卡",
-          "tags": ["瑞士工签", "B/L居留证", "工作许可"]
+          "tags": [
+            "瑞士工签",
+            "B/L居留证",
+            "工作许可"
+          ]
         },
         {
           "service_key": "ch_chch_living_in_switzerland",
           "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/moving-to-switzerland/",
           "category": "居留与签证",
-          "tags": ["瑞士居留", "B/C证", "移居瑞士"]
+          "tags": [
+            "瑞士居留",
+            "B/C证",
+            "移居瑞士"
+          ]
         },
         {
           "service_key": "ch_chch_tax_at_source",
           "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/tax-at-source/",
           "category": "税务与社保",
-          "tags": ["源泉税", "瑞士个税", "B证报税"]
+          "tags": [
+            "源泉税",
+            "瑞士个税",
+            "B证报税"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_entry_and_st_bca598",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/family-reunification/",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_entry_and_st_b08132",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/living-in-switzerland-without-gainful-employment/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_entry_and_st_1c976f",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/permits-for-living-in-switzerland/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_entry_and_st_292f97",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/travel-documents-for-entering-switzerland/",
+          "category": "居留与签证",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_entry_and_st_584b7c",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/entry-and-stay-in-switzerland/visas-for-foreign-nationals/",
+          "category": "居留与签证",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_living_in_sw_bde597",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/family-reunification/",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_living_in_sw_3477b6",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/purchasing-property/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_living_in_sw_35df59",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/living-in-switzerland/taking-out-health-insurance/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_foreign_nationals_in_switzerland_naturalisati_37aba4",
+          "url": "https://www.ch.ch/en/foreign-nationals-in-switzerland/naturalisation/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_electronic_patient_record_3641af",
+          "url": "https://www.ch.ch/en/health/electronic-patient-record/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_health_insurance_health_insurance_bene_9e0fd4",
+          "url": "https://www.ch.ch/en/health/health-insurance/health-insurance-benefits/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_health_insurance_health_insurance_cost_1e4fda",
+          "url": "https://www.ch.ch/en/health/health-insurance/health-insurance-costs/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_health_insurance_health_insurance_taki_17e690",
+          "url": "https://www.ch.ch/en/health/health-insurance/health-insurance-taking-out--changing--cancelling/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_medicines_and_narcotic_substances_cann_4331e9",
+          "url": "https://www.ch.ch/en/health/medicines-and-narcotic-substances/cannabis/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_patient_decree_285f00",
+          "url": "https://www.ch.ch/en/health/patient-decree/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_ticks_05f061",
+          "url": "https://www.ch.ch/en/health/ticks/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_health_vaccinations_4fe7f6",
+          "url": "https://www.ch.ch/en/health/vaccinations/",
+          "category": "医保与保险",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_buildin_c1ebfb",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/building-in-switzerland/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_checkli_fefe8f",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/checklist-for-buying-a-house-or-an-apartment/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_enterin_e28f2d",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/entering-into-a-contract-to-buy-your-own-home/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_financi_2c8240",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/financing-homeownership/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_purchas_19afa9",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/purchasing-property-in-switzerland-as-a-foreign-na/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_buying_property_what_is_53bd6b",
+          "url": "https://www.ch.ch/en/housing/homeownership/buying-property/what-is-the-best-form-of-homeownership-for-you/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_homeownership_taxation_of_real_estate_1316d8",
+          "url": "https://www.ch.ch/en/housing/homeownership/taxation-of-real-estate/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_moving_checklist_for_moving_home_686cb0",
+          "url": "https://www.ch.ch/en/housing/moving/checklist-for-moving-home/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_moving_notification_of_departure_and_f5343e",
+          "url": "https://www.ch.ch/en/housing/moving/notification-of-departure-and-registration/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_rent_extract_from_the_debt_enforcemen_85b642",
+          "url": "https://www.ch.ch/en/housing/rent/extract-from-the-debt-enforcement-register/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_rent_noise_damage_and_rent_46bde6",
+          "url": "https://www.ch.ch/en/housing/rent/noise--damage-and-rent/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_housing_rent_rental_and_leasing_agreements_4278fd",
+          "url": "https://www.ch.ch/en/housing/rent/rental-and-leasing-agreements/",
+          "category": "生活行政",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_debt_debt_enforcement_and_a7ba70",
+          "url": "https://www.ch.ch/en/taxes-and-finances/debt--debt-enforcement-and-bankruptcy/debt-enforcement/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_debt_debt_enforcement_and_3945c1",
+          "url": "https://www.ch.ch/en/taxes-and-finances/debt--debt-enforcement-and-bankruptcy/debts-and-personal-bankruptcy/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_debt_debt_enforcement_and_cc52eb",
+          "url": "https://www.ch.ch/en/taxes-and-finances/debt--debt-enforcement-and-bankruptcy/extract-from-the-debt-enforcement-register/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_old_age_pension_2nd_pillar_b32161",
+          "url": "https://www.ch.ch/en/taxes-and-finances/old-age-pension/2nd-pillar/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_old_age_pension_3rd_pillar_44f403",
+          "url": "https://www.ch.ch/en/taxes-and-finances/old-age-pension/3rd-pillar/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_old_age_pension_oasi_contr_747e07",
+          "url": "https://www.ch.ch/en/taxes-and-finances/old-age-pension/oasi-contributions/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_old_age_pension_old_age_pe_55fdd8",
+          "url": "https://www.ch.ch/en/taxes-and-finances/old-age-pension/old-age-pension/oasi-contributions/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_paying_taxes_0ed2f7",
+          "url": "https://www.ch.ch/en/taxes-and-finances/paying-taxes/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_tax_return_2b6ed3",
+          "url": "https://www.ch.ch/en/taxes-and-finances/tax-return/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_types_of_taxation_anticipa_f2db0b",
+          "url": "https://www.ch.ch/en/taxes-and-finances/types-of-taxation/anticipatory--withholding--tax/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_types_of_taxation_gift_tax_58db87",
+          "url": "https://www.ch.ch/en/taxes-and-finances/types-of-taxation/gift-tax/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_types_of_taxation_inherita_ed4c83",
+          "url": "https://www.ch.ch/en/taxes-and-finances/types-of-taxation/inheritance-tax/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_types_of_taxation_tax_at_s_79dca0",
+          "url": "https://www.ch.ch/en/taxes-and-finances/types-of-taxation/tax-at-source/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_taxes_and_finances_types_of_taxation_taxation_b7d7a5",
+          "url": "https://www.ch.ch/en/taxes-and-finances/types-of-taxation/taxation-of-real-estate/",
+          "category": "税务与社保",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
         }
       ]
     },
@@ -329,7 +3145,187 @@
           "service_key": "at_migration_red_white_red",
           "url": "https://www.migration.gv.at/en/types-of-immigration/permanent-immigration/",
           "category": "工作与蓝卡",
-          "tags": ["红白红卡", "奥地利工签", "高技能移民"]
+          "tags": [
+            "红白红卡",
+            "奥地利工签",
+            "高技能移民"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_menschen_aus_anderen_staaten_aufenthal_37c48e",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/aufenthalt",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "居留与签证",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_menschen_aus_anderen_staaten_online_se_b31a9d",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/online_services/Seite.3080001",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "居留与签证",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_menschen_aus_anderen_staaten_staatsbue_3e5ceb",
+          "url": "https://www.oesterreich.gv.at/en/themen/menschen_aus_anderen_staaten/staatsbuergerschaft",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "居留与签证",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_familie_und_partnerschaft_geburt_eines_3691f3",
+          "url": "https://www.oesterreich.gv.at/en/themen/familie_und_partnerschaft/geburt-eines-kindes",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "家庭与福利",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_persoenliche_dokumente_und_bestaetigun_aec59f",
+          "url": "https://www.oesterreich.gv.at/en/themen/persoenliche_dokumente_und_bestaetigungen/fuehrerschein",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "居留与签证",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_berufshaftpfl_8523fd",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/Berufshaftpflicht",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_karenz_und_mu_fcc665",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/Karenz-und-Mutterschutz",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_aeltere_arbei_948c81",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/aeltere_arbeitnehmer",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_arbeitnehmerv_bf03c1",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_berufsleben_0f10c9",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/berufsleben",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_jobsuche_3bb30c",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/jobsuche",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "工作与蓝卡",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_pension_84ea4b",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/pension",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_selbststaendi_ca3d52",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/selbststaendigkeit",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_arbeit_beruf_und_pension_titel_und_aus_ed3710",
+          "url": "https://www.oesterreich.gv.at/en/themen/arbeit_beruf_und_pension/titel_und_auszeichnungen",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_steuern_und_finanzen_bankgeschaefte_80b594",
+          "url": "https://www.oesterreich.gv.at/en/themen/steuern_und_finanzen/bankgeschaefte",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_steuern_und_finanzen_immobilienertrags_7524f9",
+          "url": "https://www.oesterreich.gv.at/en/themen/steuern_und_finanzen/immobilienertragsteuer",
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at",
+          "category": "税务与社保",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ]
         }
       ]
     },
@@ -347,7 +3343,1059 @@
           "service_key": "ie_citizens_employment_permits",
           "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/overview-employment-permits/",
           "category": "工作与蓝卡",
-          "tags": ["爱尔兰工签", "Critical Skills", "Stamp 1"]
+          "tags": [
+            "爱尔兰工签",
+            "Critical Skills",
+            "Stamp 1"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_changes_to_the_rules_f_04d5ff",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/changes-to-the-rules-for-renting-from-march-2026/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_help_with_renting_ead233",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/help-with-renting/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_help_with_renting_cost_da0a22",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/help-with-renting/cost-rental-housing/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_help_with_renting_cost_4d590b",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/help-with-renting/cost-rental-tenant-in-situ-scheme/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_help_with_renting_hous_d2acfb",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/help-with-renting/housing-assistance-payment/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_help_with_renting_tax_e3888d",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/help-with-renting/tax-issues-for-renters/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_landlords_rights_and_r_e8de09",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/landlords-rights-and-responsibilities/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_landlords_rights_and_r_a2f3d1",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/landlords-rights-and-responsibilities/landlords-rights-and-obligations/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_landlords_rights_and_r_a1a356",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/landlords-rights-and-responsibilities/registering-a-tenancy/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_landlords_rights_and_r_729c0f",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/landlords-rights-and-responsibilities/rent-increases-in-private-rented-housing/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_looking_for_a_flat_or_967b66",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/looking-for-a-flat-or-house-to-rent/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_resolving_disputes_23382c",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/resolving-disputes/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_resolving_disputes_dis_261b06",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/resolving-disputes/disputes-between-landlords-and-tenants/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_resolving_disputes_enf_73ba16",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/resolving-disputes/enforcing-a-residential-tenancies-boards-decision/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_resolving_disputes_rep_d6ec3b",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/resolving-disputes/reporting-an-issue-to-the-residential-tenancies-board/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_resolving_disputes_res_ac302c",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/resolving-disputes/residential-tenancies-board/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_4a38eb",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_345477",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/if-a-tenant-wants-to-end-a-tenancy/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_53d0c2",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/if-your-landlord-wants-you-to-leave/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_0e927f",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/illegal-eviction-and-overholding/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_9b0178",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/minimum-standards-for-rented-homes/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_136405",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/rent-books/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_b642c6",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/sharing-accommodation-with-your-landlord/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_3c145d",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/sharing-rented-accommodation/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_296a3d",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenancy-agreements-and-types-of-tenancies/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_13c55e",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/tenants-rights-and-obligations/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_housing_renting_a_home_tenants_rights_and_res_cc8123",
+          "url": "https://www.citizensinformation.ie/en/housing/renting-a-home/tenants-rights-and-responsibilities/types-of-tenancy/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_8d2491",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_artists_exemptio_9951d4",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/artists-exemption-from-income-tax/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_case_study_calcu_ac0f9c",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/case-study-calculating-your-income-tax-case-studies/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_how_to_review_yo_c81cc9",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/how-to-review-your-paye-tax/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_how_your_tax_is_3a7807",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/how-your-tax-is-calculated/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_online_services_356db1",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/online-services-for-paye-taxpayers/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_paye_overpayment_14493c",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/paye-overpayments-and-underpayments-of-tax/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_tax_and_cohabiti_3f850c",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/tax-and-cohabiting-couples/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_tax_refund_when_da2668",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/tax-refund-when-unemployed-or-out-of-work-sick/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_tax_return_non_p_cbe8a2",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/tax-return-non-paye-income/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_taxation_of_bene_79e8b6",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/taxation-of-benefits-from-employment/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_taxation_of_marr_f7ba49",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/taxation-of-married-people/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_taxation_of_self_bb9b03",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/taxation-of-self-employed-people/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_money_and_tax_tax_income_tax_universal_social_c0268b",
+          "url": "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax/universal-social-charge/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_irish_citizenship_becoming_an_6444eb",
+          "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/becoming-an-irish-citizen-through-naturalisation/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_irish_citizenship_foreign_birt_ba948e",
+          "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/foreign-births-register/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_irish_citizenship_irish_citize_8f4c63",
+          "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/irish-citizenship-through-birth-or-descent/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_irish_citizenship_your_right_t_2f08bd",
+          "url": "https://www.citizensinformation.ie/en/moving-country/irish-citizenship/your-right-to-irish-citizenship/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_moving_to_ireland_before_you_c_6f1b21",
+          "url": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/before-you-come-to-ireland/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_moving_to_ireland_coming_to_li_8f5318",
+          "url": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/coming-to-live-in-ireland/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_moving_to_ireland_coming_to_li_81d9e3",
+          "url": "https://www.citizensinformation.ie/en/moving-country/moving-to-ireland/coming-to-live-in-ireland/bringing-pets-to-ireland/",
+          "category": "入籍与长期居留",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "SE",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "瑞典移民局 Migrationsverket & 税务局",
+      "publisher": "Swedish Migration Agency (Migrationsverket)",
+      "region_level": "国家级",
+      "region_name": "瑞典",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_are_you_an_employer_ht_b567a2",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/are-you-an-employer.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_avoid_being_scammed_ht_2c1c03",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/avoid-being-scammed.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_certain_people_may_wor_939a1a",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/certain-people-may-work-in-sweden-without-a-work-permit.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_employee_or_self_emplo_a07526",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_look_for_work_html_bb0beb",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/look-for-work.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_work_temporary_work_in_swed_ad1696",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/work/temporary-work-in-sweden.html",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_contract_or_specialis_217620",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/contract-or-specialisation-education.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_doctoral_studies_html_7b4c31",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/doctoral-studies.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_higher_education_html_ba2062",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_other_studies_and_exc_419bc8",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/other-studies-and-exchange-studies-at-upper-secondary-school.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_permanent_residence_p_da3bf5",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/permanent-residence-permits-for-doctoral-students.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_live_with_someone_accompany_79b8d8",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/accompanying-family-members---students.html",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_live_with_someone_accompany_9c2733",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/accompanying-family-members---work-permits.html",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_live_with_someone_live_with_6a44a1",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/live-with-a-partner-child-or-other-relative.html",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_live_with_someone_residence_84947c",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/live-with-someone/residence-permits-for-children.html",
+          "category": "家庭与福利",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_swedish_citizenship_am_i_a_730b80",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/am-i-a-swedish-citizen.html",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_swedish_citizenship_citizen_80191a",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/citizenship-for-adults.html",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_swedish_citizenship_citizen_081623",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/citizenship-for-children.html",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_swedish_citizenship_retaini_fdc7e6",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/retaining-regaining-or-being-released-from-swedish-citizenship.html",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_visiting_sweden_invite_fami_9fa1f3",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/invite-family-friends-or-partners.html",
+          "category": "居留与签证",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_skatte_servicelankar_otherlanguages_inenglishengelska_i_8c20a1",
+          "url": "https://www.skatteverket.se/servicelankar/otherlanguages/inenglishengelska/individualsandemployees/movingtosweden.4.7be5268414bea064694c40c.html",
+          "publisher": "Skatteverket (Swedish Tax Agency)",
+          "source_name": "瑞典税务局 Skatteverket",
+          "category": "生活行政",
+          "tags": [
+            "瑞典官方",
+            "Personnummer",
+            "人口号"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_study_studies_in_a_mobility_e8c75c",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/study/studies-in-a-mobility-programme.html",
+          "category": "留学与大学",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_swedish_citizenship_what_sw_7c2b46",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/swedish-citizenship/what-swedish-citizenship-means.html",
+          "category": "入籍与长期居留",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_visiting_sweden_visiting_sw_ca0c3d",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-more-than-90-days.html",
+          "category": "居留与签证",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        },
+        {
+          "service_key": "se_mig_en_you_want_to_apply_visiting_sweden_visiting_sw_17af89",
+          "url": "https://www.migrationsverket.se/en/you-want-to-apply/visiting-sweden/visiting-sweden-for-up-to-90-days-entry-visa.html",
+          "category": "居留与签证",
+          "tags": [
+            "瑞典官方",
+            "Migrationsverket"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "ES",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "西班牙政府公共行政门户 Administración",
+      "publisher": "Government of Spain (administracion.gob.es)",
+      "region_level": "国家级",
+      "region_name": "西班牙",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_8123e0",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/centros-atencion-sociosanitaria",
+          "category": "医保与保险",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_f53d02",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/estancia-tse",
+          "category": "医保与保险",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_cd4e97",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/numeros-urgencia",
+          "category": "医保与保险",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_b723bc",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/prevencion-salud",
+          "category": "医保与保险",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_bd086b",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/asistencia-sanitaria/tratamiento-medico",
+          "category": "医保与保险",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_187b70",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/investigacion/impuestos",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_f8e2fd",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/investigacion/info-general",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_1efd36",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/practicas/contrato",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_06113b",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/practicas/programas",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_d404ba",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/adultos",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_2a204a",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/infantil",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_21a449",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/organizacion",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_04481c",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/primaria",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_812669",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/secundaria",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_3ff997",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/sistema-educativo/superior",
+          "category": "留学与大学",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_77d652",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/educacion/voluntariado",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_d284f9",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/genero",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_385890",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/menores/adopcion",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_b50f54",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/menores/gestacion-sustitucion",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_cda4d4",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/menores/nacimiento",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_55d63a",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/menores/responsabilidad-parental-custodia",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_8b750d",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/familia/pareja/matrimonio",
+          "category": "家庭与福利",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "IT",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "意大利国家警察局 & 税务局",
+      "publisher": "Italian State Police / Agenzia delle Entrate",
+      "region_level": "国家级",
+      "region_name": "意大利",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "it_polizia_articolo_10716_10d9fc",
+          "url": "https://www.poliziadistato.it/articolo/10716",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10717_c97407",
+          "url": "https://www.poliziadistato.it/articolo/10717",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "入籍与长期居留",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10718_6ad1e6",
+          "url": "https://www.poliziadistato.it/articolo/10718",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "家庭与福利",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10719_8c3ec4",
+          "url": "https://www.poliziadistato.it/articolo/10719",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "留学与大学",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10720_0a562f",
+          "url": "https://www.poliziadistato.it/articolo/10720",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "工作与蓝卡",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10721_701faa",
+          "url": "https://www.poliziadistato.it/articolo/10721",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10722_b672a5",
+          "url": "https://www.poliziadistato.it/articolo/10722",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10723_8a2585",
+          "url": "https://www.poliziadistato.it/articolo/10723",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10619_80b239",
+          "url": "https://www.poliziadistato.it/articolo/10619",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10538_1b2816",
+          "url": "https://www.poliziadistato.it/articolo/10538",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "工作与蓝卡",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10582_7dbe49",
+          "url": "https://www.poliziadistato.it/articolo/10582",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "家庭与福利",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10136_f8eda6",
+          "url": "https://www.poliziadistato.it/articolo/10136",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_10167_dcce06",
+          "url": "https://www.poliziadistato.it/articolo/10167",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
+        },
+        {
+          "service_key": "it_polizia_articolo_11082_b1cf54",
+          "url": "https://www.poliziadistato.it/articolo/11082",
+          "publisher": "Polizia di Stato (Italian State Police)",
+          "source_name": "意大利国家警察局（移民居留）",
+          "category": "入籍与长期居留",
+          "tags": [
+            "意大利官方",
+            "Permesso di soggiorno"
+          ]
         }
       ]
     }
