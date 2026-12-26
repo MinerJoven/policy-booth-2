@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BookmarkCheck, Cloud, HardDrive, Trash2 } from "lucide-react";
+import { ArrowRight, BookmarkCheck, Check, Cloud, Copy, HardDrive, Trash2 } from "lucide-react";
 import {
   readLocalBookmarks,
   toggleBookmarkClient,
@@ -17,6 +17,8 @@ export function SavedListClient() {
   const [policiesMap, setPoliciesMap] = useState<Record<string, PolicyV2>>({});
   const [authenticated, setAuthenticated] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [filterCountry, setFilterCountry] = useState<string>("ALL");
+  const [copiedAll, setCopiedAll] = useState(false);
 
   useEffect(() => {
     async function load() {
@@ -84,6 +86,34 @@ export function SavedListClient() {
     load();
   }, []);
 
+  const countryList = useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const e of entries) {
+      const cc = (policiesMap[e.policyId]?.countryCode || e.countryCode || "DE").toUpperCase();
+      counts[cc] = (counts[cc] ?? 0) + 1;
+    }
+    return Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  }, [entries, policiesMap]);
+
+  const visibleEntries = useMemo(() => {
+    if (filterCountry === "ALL") return entries;
+    return entries.filter((e) => {
+      const cc = (policiesMap[e.policyId]?.countryCode || e.countryCode || "DE").toUpperCase();
+      return cc === filterCountry;
+    });
+  }, [entries, policiesMap, filterCountry]);
+
+  const overallStats = useMemo(() => {
+    let totalReq = 0;
+    let doneReq = 0;
+    for (const e of visibleEntries) {
+      const reqs = policiesMap[e.policyId]?.requirementsZh ?? [];
+      totalReq += reqs.length;
+      doneReq += e.checkedRequirements.filter((idx) => reqs.length === 0 || idx < reqs.length).length;
+    }
+    return { totalReq, doneReq };
+  }, [visibleEntries, policiesMap]);
+
   async function removeEntry(entry: LocalBookmarkEntry) {
     const p = policiesMap[entry.policyId];
     await toggleBookmarkClient({
@@ -95,35 +125,139 @@ export function SavedListClient() {
     setEntries((prev) => prev.filter((item) => item.policyId !== entry.policyId));
   }
 
+  async function handleCopyAll() {
+    const blocks = visibleEntries.map((entry, idx) => {
+      const policy = policiesMap[entry.policyId];
+      const country = getCountryMeta(policy?.countryCode || entry.countryCode);
+      const reqs = policy?.requirementsZh ?? [];
+      const reqLines = reqs.map(
+        (r, i) => `  ${entry.checkedRequirements.includes(i) ? "[x]" : "[ ]"} ${r}`
+      );
+      return [
+        `${idx + 1}. ${country.flag}【${country.name}】${policy?.titleZh || entry.titleZh || "已收藏政策"}`,
+        policy?.feesZh && policy.feesZh !== "未查到" ? `   费用：${policy.feesZh}` : "",
+        reqLines.length > 0 ? reqLines.join("\n") : "",
+        entry.note ? `   我的备注：${entry.note}` : "",
+        policy?.sourceUrl ? `   官网：${policy.sourceUrl}` : ""
+      ]
+        .filter(Boolean)
+        .join("\n");
+    });
+
+    try {
+      await navigator.clipboard.writeText(
+        `📋 我的欧洲办事清单（来自欧洲政策展台）\n\n${blocks.join("\n\n")}`
+      );
+      setCopiedAll(true);
+      setTimeout(() => setCopiedAll(false), 2000);
+    } catch {
+      // Clipboard blocked
+    }
+  }
+
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-panel border border-line bg-white p-5 shadow-card">
-        <div>
-          <h1 className="flex items-center gap-2 text-2xl font-extrabold text-ink">
-            <BookmarkCheck className="h-6 w-6 text-policy-green" />
-            我的办事清单
-          </h1>
-          <p className="mt-1 text-xs text-sub sm:text-sm">
-            集中跟踪你收藏的各国政策、材料准备进度与个人预约备注
-          </p>
+      <div className="rounded-panel border border-line bg-white p-5 shadow-card">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h1 className="flex items-center gap-2 text-2xl font-extrabold text-ink">
+              <BookmarkCheck className="h-6 w-6 text-policy-green" />
+              我的办事清单
+            </h1>
+            <p className="mt-1 text-xs text-sub sm:text-sm">
+              集中跟踪你收藏的各国政策、材料准备进度与个人预约备注
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            {entries.length > 0 ? (
+              <button
+                type="button"
+                onClick={handleCopyAll}
+                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-3 py-1.5 text-xs font-bold text-ink transition hover:border-policy-blue hover:text-policy-blue"
+              >
+                {copiedAll ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-policy-green" />
+                    已复制全部清单
+                  </>
+                ) : (
+                  <>
+                    <Copy className="h-3.5 w-3.5" />
+                    导出全部清单
+                  </>
+                )}
+              </button>
+            ) : null}
+
+            {authenticated ? (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-policy-green-soft px-3 py-1.5 text-xs font-bold text-policy-green">
+                <Cloud className="h-3.5 w-3.5" />
+                已开启云端同步
+              </span>
+            ) : (
+              <a
+                href={`${INDEX_PORTAL_URL}/auth?next=${encodeURIComponent(
+                  typeof window !== "undefined" ? window.location.href : ""
+                )}`}
+                className="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-3 py-1.5 text-xs font-bold text-ink hover:border-policy-green"
+              >
+                <HardDrive className="h-3.5 w-3.5 text-sub" />
+                本地保存中 · 登录同步多设备
+              </a>
+            )}
+          </div>
         </div>
 
-        {authenticated ? (
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-policy-green-soft px-3 py-1 text-xs font-bold text-policy-green">
-            <Cloud className="h-3.5 w-3.5" />
-            已开启云端同步
-          </span>
-        ) : (
-          <a
-            href={`${INDEX_PORTAL_URL}/auth?next=${encodeURIComponent(
-              typeof window !== "undefined" ? window.location.href : ""
-            )}`}
-            className="inline-flex items-center gap-1.5 rounded-full border border-line bg-paper px-3 py-1.5 text-xs font-bold text-ink hover:border-policy-green"
-          >
-            <HardDrive className="h-3.5 w-3.5 text-sub" />
-            本地保存中 · 登录同步多设备
-          </a>
-        )}
+        {/* 国家筛选与总进度条 */}
+        {!loading && entries.length > 0 ? (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3.5">
+            <div className="flex flex-wrap gap-1.5">
+              {countryList.length > 1 ? (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => setFilterCountry("ALL")}
+                    className={`rounded-full border px-3 py-1 text-xs font-bold ${
+                      filterCountry === "ALL"
+                        ? "border-ink bg-ink text-white"
+                        : "border-line bg-paper text-ink"
+                    }`}
+                  >
+                    全部 ({entries.length})
+                  </button>
+                  {countryList.map(([cc, cnt]) => {
+                    const meta = getCountryMeta(cc);
+                    return (
+                      <button
+                        key={cc}
+                        type="button"
+                        onClick={() => setFilterCountry(cc)}
+                        className={`rounded-full border px-3 py-1 text-xs font-bold ${
+                          filterCountry === cc
+                            ? "border-ink bg-ink text-white"
+                            : "border-line bg-paper text-ink hover:border-policy-green"
+                        }`}
+                      >
+                        {meta.flag} {meta.name} ({cnt})
+                      </button>
+                    );
+                  })}
+                </>
+              ) : (
+                <span className="text-xs font-bold text-sub">
+                  共收藏 {visibleEntries.length} 项政策
+                </span>
+              )}
+            </div>
+
+            {overallStats.totalReq > 0 ? (
+              <span className="text-xs font-bold text-policy-green">
+                材料总进度：{overallStats.doneReq} / {overallStats.totalReq} 项
+              </span>
+            ) : null}
+          </div>
+        ) : null}
       </div>
 
       {loading ? (
@@ -145,7 +279,7 @@ export function SavedListClient() {
         </div>
       ) : (
         <div className="grid gap-3">
-          {entries.map((entry) => {
+          {visibleEntries.map((entry) => {
             const policy = policiesMap[entry.policyId];
             const country = getCountryMeta(policy?.countryCode || entry.countryCode);
             const totalReq = policy?.requirementsZh?.length ?? 0;
@@ -161,9 +295,12 @@ export function SavedListClient() {
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="rounded-md bg-paper px-2 py-0.5 text-xs font-bold text-ink">
+                      <Link
+                        href={`/countries/${country.code}`}
+                        className="rounded-md bg-paper px-2 py-0.5 text-xs font-bold text-ink hover:text-policy-green"
+                      >
                         {country.flag} {country.name}
-                      </span>
+                      </Link>
                       {policy?.category ? (
                         <span className="rounded-md bg-policy-blue-soft px-2 py-0.5 text-xs font-semibold text-policy-blue">
                           {policy.category}

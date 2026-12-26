@@ -34,11 +34,14 @@ export function PolicyCard({ policy }: PolicyCardProps) {
       {/* 顶行：国家/地区 + 状态徽章 + 收藏 */}
       <div className="flex items-start justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="inline-flex items-center gap-1 rounded-md bg-paper px-2 py-0.5 text-xs font-bold text-ink">
+          <Link
+            href={`/countries/${policy.countryCode}`}
+            className="inline-flex items-center gap-1 rounded-md bg-paper px-2 py-0.5 text-xs font-bold text-ink transition hover:bg-policy-green-soft hover:text-policy-green"
+          >
             <span>{country.flag}</span>
             <span>{country.name}</span>
             {showRegion ? <span className="font-medium text-sub">· {policy.regionName}</span> : null}
-          </span>
+          </Link>
 
           <span className="rounded-md bg-policy-blue-soft px-2 py-0.5 text-xs font-semibold text-policy-blue">
             {policy.category}

@@ -517,7 +517,8 @@ export async function listRecentSyncRunsData(limit = 5): Promise<SyncRunSummary[
 
 export async function getComparePoliciesData(
   countries: string[],
-  category: string
+  category: string,
+  keyword?: string
 ): Promise<Record<string, PolicyV2[]>> {
   const client = getPublicClient();
   const grouped: Record<string, PolicyV2[]> = {};
@@ -538,23 +539,80 @@ export async function getComparePoliciesData(
         countries.map((c) => c.toUpperCase())
       )
       .order("updated_at", { ascending: false })
-      .limit(120);
+      .limit(240);
 
     if (category) {
       q = q.eq("category", category);
+    }
+    if (keyword) {
+      const safe = sanitizeFilterQuery(keyword);
+      if (safe) {
+        q = q.or(
+          `title_zh.ilike.%${safe}%,title_orig.ilike.%${safe}%,summary_zh.ilike.%${safe}%`
+        );
+      }
     }
 
     const { data } = await q;
     for (const row of (data ?? []) as PolicyPageRow[]) {
       const p = rowToPolicyV2(row);
       if (!grouped[p.countryCode]) grouped[p.countryCode] = [];
-      if (grouped[p.countryCode].length < 8) {
+      if (grouped[p.countryCode].length < 10) {
         grouped[p.countryCode].push(p);
       }
     }
     return grouped;
   } catch {
     return grouped;
+  }
+}
+
+export interface CountryOverviewData {
+  policies: PolicyV2[];
+  total: number;
+  categoryCounts: Record<string, number>;
+  latestCheckedAt?: string;
+}
+
+export async function getCountryOverviewData(countryCode: string): Promise<CountryOverviewData> {
+  const client = getPublicClient();
+  const empty: CountryOverviewData = { policies: [], total: 0, categoryCounts: {} };
+  if (!client) return empty;
+
+  try {
+    const code = countryCode.toUpperCase();
+    const { data, error } = await client
+      .from(getV2PolicyTableName())
+      .select("*")
+      .eq("translated", true)
+      .eq("is_active", true)
+      .eq("status", "published")
+      .eq("country_code", code)
+      .order("updated_at", { ascending: false })
+      .limit(400);
+
+    if (error || !data) return empty;
+
+    const policies = (data as PolicyPageRow[]).map(rowToPolicyV2);
+    const categoryCounts: Record<string, number> = {};
+    let latestCheckedAt: string | undefined;
+
+    for (const p of policies) {
+      categoryCounts[p.category] = (categoryCounts[p.category] ?? 0) + 1;
+      const ts = p.lastCheckedAt || p.lastFetchedAt;
+      if (ts && (!latestCheckedAt || ts > latestCheckedAt)) {
+        latestCheckedAt = ts;
+      }
+    }
+
+    return {
+      policies,
+      total: policies.length,
+      categoryCounts,
+      latestCheckedAt
+    };
+  } catch {
+    return empty;
   }
 }
 

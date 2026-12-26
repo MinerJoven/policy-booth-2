@@ -19,6 +19,7 @@ import hashlib
 import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -291,36 +292,62 @@ def run_collection(
     touched_countries: set[str] = set()
     registry_keys: set[str] = set()
 
-    with httpx.Client(headers=HEADERS, follow_redirects=True, timeout=20.0) as http:
+    def process_single_entry(
+        src: dict[str, Any],
+        entry: dict[str, Any],
+    ) -> tuple[str, dict[str, Any] | None]:
+        """线程安全抓取单条，返回 (action, payload)，写库回到主线程统一串行执行。"""
+        sk = entry["service_key"]
+        url = entry["url"]
+        cc = str(src["country_code"]).upper()
+        adapter = src.get("adapter", "official_html")
+        existing = by_key.get(sk)
+
+        try:
+            with httpx.Client(headers=HEADERS, follow_redirects=True, timeout=20.0) as c_http:
+                if adapter == "govuk_api":
+                    res = fetch_govuk_api(
+                        c_http,
+                        entry["api_path"],
+                        etag=existing.get("etag") if existing else None,
+                        last_modified=existing.get("last_modified") if existing else None,
+                    )
+                else:
+                    res = fetch_official_html(
+                        c_http,
+                        url,
+                        etag=existing.get("etag") if existing else None,
+                        last_modified=existing.get("last_modified") if existing else None,
+                    )
+            return ("ok", {"src": src, "entry": entry, "existing": existing, "res": res, "cc": cc})
+        except Exception as exc:
+            return ("err", {"sk": sk, "error": str(exc)})
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
         for src in sources:
             cc = str(src["country_code"]).upper()
             touched_countries.add(cc)
-            adapter = src.get("adapter", "official_html")
-            print(f"\n== 采集 {cc} · {src['source_name']} ({len(src['entries'])} 项) ==")
+            entries_list = src["entries"]
+            print(f"\n== 采集 {cc} · {src['source_name']} ({len(entries_list)} 项) ==")
+            for e in entries_list:
+                registry_keys.add(e["service_key"])
 
-            for entry in src["entries"]:
-                sk = entry["service_key"]
-                registry_keys.add(sk)
-                url = entry["url"]
-                existing = by_key.get(sk)
+            futures = [pool.submit(process_single_entry, src, entry) for entry in entries_list]
+            for fut in as_completed(futures):
+                status_tag, data = fut.result()
                 stats["checked"] += 1
+                if status_tag == "err" or not data:
+                    stats["errors"] += 1
+                    print(f"  [ERR] {data['sk'] if data else '?'}: {data['error'] if data else 'unknown'}")
+                    continue
+
+                entry = data["entry"]
+                existing = data["existing"]
+                res = data["res"]
+                sk = entry["service_key"]
+                url = entry["url"]
 
                 try:
-                    if adapter == "govuk_api":
-                        res = fetch_govuk_api(
-                            http,
-                            entry["api_path"],
-                            etag=existing.get("etag") if existing else None,
-                            last_modified=existing.get("last_modified") if existing else None,
-                        )
-                    else:
-                        res = fetch_official_html(
-                            http,
-                            url,
-                            etag=existing.get("etag") if existing else None,
-                            last_modified=existing.get("last_modified") if existing else None,
-                        )
-
                     if res.get("gone"):
                         if existing:
                             handle_gone_policy(db, existing, stats, dry_run)
@@ -351,7 +378,6 @@ def run_collection(
 
                     new_hash = sha256_text(raw_text)
 
-                    # 情况 A：已存在且正文 Hash 完全一致 → 零 AI 成本
                     if existing and existing.get("content_hash") == new_hash and existing.get("translated"):
                         stats["unchanged"] += 1
                         if not dry_run:
@@ -361,7 +387,6 @@ def run_collection(
                                 "etag": res.get("etag"),
                                 "last_modified": res.get("last_modified"),
                             }
-                            # 若曾下架但恢复可访问，重新激活
                             if existing.get("status") == "archived":
                                 patch["status"] = "published"
                                 patch["is_active"] = True
@@ -369,7 +394,6 @@ def run_collection(
                         print(f"  [SAME] {sk}")
                         continue
 
-                    # 情况 B：已存在但官网内容发生了实质改版 → 标记需重译（保留旧中文不闪空）
                     if existing:
                         stats["updated"] += 1
                         print(f"  [CHANGED] {sk} 正文更新({len(raw_text)} chars)，排队重译")
@@ -394,7 +418,6 @@ def run_collection(
                             )
                         continue
 
-                    # 情况 C：全新官方页面 → status='pending', translated=False（前端绝不露出）
                     stats["created"] += 1
                     print(f"  [NEW] {sk} ({len(raw_text)} chars) -> 待翻译")
                     if not dry_run:
@@ -433,13 +456,11 @@ def run_collection(
                             "last_checked_at": now_iso,
                         }
                         db.upsert("policy_pages", new_row, on_conflict="service_key")
-
                 except Exception as exc:
                     stats["errors"] += 1
                     print(f"  [ERR] {sk}: {exc}")
 
-                time.sleep(0.15)
-
+    with httpx.Client(headers=HEADERS, follow_redirects=True, timeout=20.0) as http:
         # 存量德国等老记录的轻量存活巡检（HEAD 请求检测 404/410 下架，不动 Wayback）
         if check_existing_de and (not countries_filter or "DE" in countries_filter):
             de_rows = [

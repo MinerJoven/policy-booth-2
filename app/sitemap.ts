@@ -8,7 +8,7 @@ export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = getSiteUrl();
-  const policies = await listPolicySlugsForSitemap(1000);
+  const policies = await listPolicySlugsForSitemap(2000);
 
   const staticPaths = ["", "/policies", "/compare", "/updates", "/saved", "/search", "/about"].map(
     (path) => ({
@@ -18,7 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   );
 
   const countryPaths = COUNTRIES.map((c) => ({
-    url: `${baseUrl}/policies?country=${c.code}`,
+    url: `${baseUrl}/countries/${c.code}`,
     lastModified: new Date()
   }));
 

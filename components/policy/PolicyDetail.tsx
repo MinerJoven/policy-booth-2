@@ -3,6 +3,7 @@ import {
   ArrowLeft,
   Briefcase,
   CalendarDays,
+  CheckCircle2,
   Clock,
   Coins,
   ExternalLink,
@@ -12,6 +13,7 @@ import {
 } from "lucide-react";
 import { DisclaimerBanner } from "@/components/layout/DisclaimerBanner";
 import { BookmarkButton } from "@/components/policy/BookmarkButton";
+import { CopySummaryButton } from "@/components/policy/CopySummaryButton";
 import { FeedbackButton } from "@/components/policy/FeedbackButton";
 import { GlossaryCards } from "@/components/policy/GlossaryCards";
 import { InteractiveChecklist } from "@/components/policy/InteractiveChecklist";
@@ -32,34 +34,67 @@ function safeExternalUrl(raw: string): string {
   }
 }
 
+function getFreshnessLabel(iso?: string): string {
+  if (!iso) return "已核验";
+  const diffMs = Date.now() - new Date(iso).getTime();
+  const days = Math.floor(diffMs / (24 * 60 * 60 * 1000));
+  if (days <= 0) return "今日已核验";
+  if (days === 1) return "昨日已核验";
+  if (days <= 7) return `${days} 天前核验`;
+  return formatDate(iso);
+}
+
 export function PolicyDetail({ policy }: PolicyDetailProps) {
   const country = getCountryMeta(policy.countryCode);
   const officialHref = safeExternalUrl(policy.sourceUrl);
   const hasFee = Boolean(policy.feesZh && policy.feesZh !== "未查到");
   const hasDuration = Boolean(policy.durationZh && policy.durationZh !== "未查到");
+  const hasChecklist = (policy.requirementsZh?.length ?? 0) > 0;
+  const hasSteps = (policy.stepsZh?.length ?? 0) > 0;
+  const hasGlossary = (policy.glossaryZh?.length ?? 0) > 0;
+  const freshness = getFreshnessLabel(policy.lastCheckedAt || policy.lastFetchedAt);
   const isWorkRelated =
     policy.category === "工作与蓝卡" ||
     policy.tags.some((t) => /工作|蓝卡|求职|就业/.test(t));
 
   return (
     <article className="mx-auto max-w-4xl px-4 py-6 sm:px-5 sm:py-8">
-      {/* 返回 + 操作行 */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <Link
-          href={`/policies?country=${policy.countryCode}`}
-          className="focus-ring inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-xs font-bold text-sub shadow-card transition hover:border-policy-green hover:text-policy-green"
-        >
-          <ArrowLeft className="h-3.5 w-3.5" />
-          返回 {country.flag} {country.name}政策列表
-        </Link>
+      {/* 返回 + 分享/收藏操作行 */}
+      <div className="flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            href={`/countries/${policy.countryCode}`}
+            className="focus-ring inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-xs font-bold text-sub shadow-card transition hover:border-policy-green hover:text-policy-green"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            {country.flag} {country.name}落地指南
+          </Link>
+          <Link
+            href={`/policies?country=${policy.countryCode}&category=${encodeURIComponent(policy.category)}`}
+            className="hidden rounded-full border border-line bg-paper px-3 py-1.5 text-xs font-semibold text-sub transition hover:text-ink sm:inline-flex"
+          >
+            同类政策 →
+          </Link>
+        </div>
 
-        <BookmarkButton
-          policyId={policy.id}
-          slug={policy.slug}
-          titleZh={policy.titleZh}
-          countryCode={policy.countryCode}
-          withLabel
-        />
+        <div className="flex flex-wrap items-center gap-2">
+          <CopySummaryButton
+            countryFlag={country.flag}
+            countryName={country.name}
+            titleZh={policy.titleZh}
+            feesZh={policy.feesZh}
+            durationZh={policy.durationZh}
+            requirements={policy.requirementsZh ?? []}
+            sourceUrl={officialHref}
+          />
+          <BookmarkButton
+            policyId={policy.id}
+            slug={policy.slug}
+            titleZh={policy.titleZh}
+            countryCode={policy.countryCode}
+            withLabel
+          />
+        </div>
       </div>
 
       {/* 状态告警：已下架或刚修订 */}
@@ -83,18 +118,31 @@ export function PolicyDetail({ policy }: PolicyDetailProps) {
 
       {/* 标题主卡 */}
       <header className="mt-4 rounded-panel border border-line bg-white p-5 shadow-card sm:p-6">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1 rounded-md bg-paper px-2.5 py-1 text-xs font-bold text-ink">
-            {country.flag} {country.name}
-            {policy.regionName && policy.regionName !== country.name && policy.regionName !== "联邦"
-              ? ` · ${policy.regionName}`
-              : ""}
-          </span>
-          <span className="rounded-md bg-policy-blue-soft px-2.5 py-1 text-xs font-bold text-policy-blue">
-            {policy.category}
-          </span>
-          <span className="rounded-md bg-paper px-2.5 py-1 text-xs font-medium text-sub">
-            {policy.regionLevel}
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href={`/countries/${policy.countryCode}`}
+              className="inline-flex items-center gap-1 rounded-md bg-paper px-2.5 py-1 text-xs font-bold text-ink hover:bg-policy-green-soft hover:text-policy-green"
+            >
+              {country.flag} {country.name}
+              {policy.regionName && policy.regionName !== country.name && policy.regionName !== "联邦"
+                ? ` · ${policy.regionName}`
+                : ""}
+            </Link>
+            <Link
+              href={`/policies?country=${policy.countryCode}&category=${encodeURIComponent(policy.category)}`}
+              className="rounded-md bg-policy-blue-soft px-2.5 py-1 text-xs font-bold text-policy-blue hover:opacity-85"
+            >
+              {policy.category}
+            </Link>
+            <span className="rounded-md bg-paper px-2.5 py-1 text-xs font-medium text-sub">
+              {policy.regionLevel}
+            </span>
+          </div>
+
+          <span className="inline-flex items-center gap-1 rounded-full bg-policy-green-soft px-2.5 py-0.5 text-[11px] font-bold text-policy-green">
+            <CheckCircle2 className="h-3 w-3" />
+            {freshness}
           </span>
         </div>
 
@@ -133,6 +181,40 @@ export function PolicyDetail({ policy }: PolicyDetailProps) {
             ))}
           </div>
         ) : null}
+
+        {/* 页内快速锚点导航（方便手机端一跳直达） */}
+        <div className="mt-4 flex flex-wrap gap-1.5 border-t border-line pt-3.5 text-xs font-bold">
+          {hasChecklist ? (
+            <a
+              href="#checklist"
+              className="rounded-full bg-paper px-3 py-1 text-ink transition hover:bg-policy-green-soft hover:text-policy-green"
+            >
+              材料清单 ({policy.requirementsZh.length})
+            </a>
+          ) : null}
+          {hasSteps ? (
+            <a
+              href="#steps"
+              className="rounded-full bg-paper px-3 py-1 text-ink transition hover:bg-policy-blue-soft hover:text-policy-blue"
+            >
+              办理步骤 ({policy.stepsZh.length})
+            </a>
+          ) : null}
+          {hasGlossary ? (
+            <a
+              href="#glossary"
+              className="rounded-full bg-paper px-3 py-1 text-ink transition hover:bg-policy-gold-soft hover:text-policy-gold"
+            >
+              官方原词 ({policy.glossaryZh.length})
+            </a>
+          ) : null}
+          <a
+            href="#official"
+            className="rounded-full bg-paper px-3 py-1 text-ink transition hover:bg-ink hover:text-white"
+          >
+            直达官网
+          </a>
+        </div>
       </header>
 
       {/* 三联速览指标卡 */}
@@ -172,17 +254,22 @@ export function PolicyDetail({ policy }: PolicyDetailProps) {
       {/* 主体办事内容 */}
       <div className="mt-5 space-y-5">
         {/* 可勾选材料清单 + 个人备注 */}
-        <InteractiveChecklist
-          policyId={policy.id}
-          slug={policy.slug}
-          titleZh={policy.titleZh}
-          countryCode={policy.countryCode}
-          requirements={policy.requirementsZh ?? []}
-        />
+        <div id="checklist" className="scroll-mt-20">
+          <InteractiveChecklist
+            policyId={policy.id}
+            slug={policy.slug}
+            titleZh={policy.titleZh}
+            countryCode={policy.countryCode}
+            requirements={policy.requirementsZh ?? []}
+          />
+        </div>
 
         {/* 分步办理流程 */}
-        {policy.stepsZh?.length > 0 ? (
-          <section className="rounded-card border border-line bg-white p-4 shadow-card sm:p-5">
+        {hasSteps ? (
+          <section
+            id="steps"
+            className="scroll-mt-20 rounded-card border border-line bg-white p-4 shadow-card sm:p-5"
+          >
             <h2 className="flex items-center gap-2 text-base font-extrabold text-ink">
               <ListChecks className="h-4 w-4 text-policy-blue" />
               办理步骤
@@ -204,10 +291,17 @@ export function PolicyDetail({ policy }: PolicyDetailProps) {
         ) : null}
 
         {/* 官方外文术语速查 */}
-        <GlossaryCards items={policy.glossaryZh} />
+        {hasGlossary ? (
+          <div id="glossary" className="scroll-mt-20">
+            <GlossaryCards items={policy.glossaryZh} />
+          </div>
+        ) : null}
 
         {/* 官方来源与行动入口 */}
-        <section className="rounded-card border border-line bg-white p-5 shadow-card">
+        <section
+          id="official"
+          className="scroll-mt-20 rounded-card border border-line bg-white p-5 shadow-card"
+        >
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="min-w-0">
               <p className="flex items-center gap-1.5 text-xs font-bold text-sub">

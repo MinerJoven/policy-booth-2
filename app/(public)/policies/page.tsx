@@ -59,9 +59,19 @@ export default async function PoliciesPage({ searchParams }: PoliciesPageProps) 
               {selectedCountry ? selectedCountry.officialHint : "支持按国家、主题、层级和办事清单筛选"}
             </p>
           </div>
-          <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-sub">
-            共 <strong className="text-ink">{result.total}</strong> 条在效政策
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            {selectedCountry ? (
+              <Link
+                href={`/countries/${selectedCountry.code}`}
+                className="rounded-full bg-policy-green-soft px-3 py-1 text-xs font-bold text-policy-green hover:underline"
+              >
+                看 {selectedCountry.name} 4 阶段落地手册 →
+              </Link>
+            ) : null}
+            <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-sub">
+              共 <strong className="text-ink">{result.total}</strong> 条在效政策
+            </span>
+          </div>
         </div>
 
         <div className="mt-3.5">

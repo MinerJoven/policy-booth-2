@@ -156,7 +156,11 @@ def cmd_export_pending(args: argparse.Namespace) -> None:
                     {
                         "started_at": started_at,
                         "status": "running",
-                        "countries": countries or ["EU", "DE", "UK", "FR", "NL", "CH", "AT", "IE"],
+                        "countries": countries
+                        or [
+                            "EU", "DE", "UK", "FR", "NL", "IE", "CH", "SE", "ES", "AT", "IT",
+                            "FI", "DK", "NO", "BE", "PT", "PL",
+                        ],
                     },
                 )
                 run_id = inserted[0]["id"] if inserted else None

@@ -15,7 +15,7 @@ export function PolicyWizard({ activeCountryCodes }: PolicyWizardProps) {
     (c) => activeCountryCodes.includes(c.code) || c.tier <= 1
   );
   const [stage, setStage] = useState<"pre" | "in">("in");
-  const [country, setCountry] = useState<string>(activeCountryCodes[0] || "DE");
+  const [country, setCountry] = useState<string>("DE");
   const [intent, setIntent] = useState<string>("work");
 
   function handleGo() {
@@ -108,7 +108,14 @@ export function PolicyWizard({ activeCountryCodes }: PolicyWizardProps) {
         </div>
       </div>
 
-      <div className="mt-4 flex items-center justify-end">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => router.push(`/countries/${country}`)}
+          className="text-xs font-bold text-policy-blue hover:underline"
+        >
+          或者直接看该国完整落地时间轴 →
+        </button>
         <button
           type="button"
           onClick={handleGo}

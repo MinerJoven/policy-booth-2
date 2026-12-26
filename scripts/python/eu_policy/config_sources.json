@@ -532,6 +532,60 @@
             "欧盟官方",
             "Your Europe"
           ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_travel_carry_animal_plant_in_c0c25f",
+          "url": "https://europa.eu/youreurope/citizens/travel/carry/animal-plant/index_en.htm",
+          "category": "宠物与犬税",
+          "tags": [
+            "欧盟宠物护照",
+            "带宠跨国"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_vehicles_driving_licence_get_2c206e",
+          "url": "https://europa.eu/youreurope/citizens/vehicles/driving-licence/get-driving-licence/index_en.htm",
+          "category": "交通与驾照",
+          "tags": [
+            "欧盟考驾照",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_vehicles_driving_licence_dri_87f50a",
+          "url": "https://europa.eu/youreurope/citizens/vehicles/driving-licence/driving-licence-renewal-exchange/index_en.htm",
+          "category": "交通与驾照",
+          "tags": [
+            "欧盟驾照更新",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_vehicles_registration_regist_2c8360",
+          "url": "https://europa.eu/youreurope/citizens/vehicles/registration/registration-abroad/index_en.htm",
+          "category": "交通与驾照",
+          "tags": [
+            "欧盟车辆上牌",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_vehicles_insurance_validity_16a2dc",
+          "url": "https://europa.eu/youreurope/citizens/vehicles/insurance/validity/index_en.htm",
+          "category": "交通与驾照",
+          "tags": [
+            "欧盟车险",
+            "Your Europe"
+          ]
+        },
+        {
+          "service_key": "eu_ye_youreurope_citizens_work_social_security_and_ben_eae0df",
+          "url": "https://europa.eu/youreurope/citizens/work/social-security-and-benefits/social-security-cover-abroad/index_en.htm",
+          "category": "税务与社保",
+          "tags": [
+            "跨国社保",
+            "Your Europe"
+          ]
         }
       ]
     },
@@ -1433,6 +1487,296 @@
             "英国官方",
             "GOV.UK"
           ]
+        },
+        {
+          "service_key": "uk_gov_replace_a_driving_licence_0dc4a4",
+          "url": "https://www.gov.uk/replace-a-driving-licence",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/replace-a-driving-licence"
+        },
+        {
+          "service_key": "uk_gov_vehicle_log_book_0e3bb3",
+          "url": "https://www.gov.uk/vehicle-log-book",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/vehicle-log-book"
+        },
+        {
+          "service_key": "uk_gov_vehicle_tax_direct_debit_fe0891",
+          "url": "https://www.gov.uk/vehicle-tax-direct-debit",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/vehicle-tax-direct-debit"
+        },
+        {
+          "service_key": "uk_gov_vehicle_tax_rate_tables_8f8f1e",
+          "url": "https://www.gov.uk/vehicle-tax-rate-tables",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/vehicle-tax-rate-tables"
+        },
+        {
+          "service_key": "uk_gov_penalty_points_endorsements_da1194",
+          "url": "https://www.gov.uk/penalty-points-endorsements",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/penalty-points-endorsements"
+        },
+        {
+          "service_key": "uk_gov_vehicle_insurance_84962f",
+          "url": "https://www.gov.uk/vehicle-insurance",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/vehicle-insurance"
+        },
+        {
+          "service_key": "uk_gov_scrapped_and_written_off_vehicles_bc95c3",
+          "url": "https://www.gov.uk/scrapped-and-written-off-vehicles",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/scrapped-and-written-off-vehicles"
+        },
+        {
+          "service_key": "uk_gov_health_conditions_and_driving_c74b80",
+          "url": "https://www.gov.uk/health-conditions-and-driving",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/health-conditions-and-driving"
+        },
+        {
+          "service_key": "uk_gov_personalised_vehicle_registration_numbers_a42cd4",
+          "url": "https://www.gov.uk/personalised-vehicle-registration-numbers",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/personalised-vehicle-registration-numbers"
+        },
+        {
+          "service_key": "uk_gov_id_for_driving_licence_8f09e9",
+          "url": "https://www.gov.uk/id-for-driving-licence",
+          "category": "交通与驾照",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/id-for-driving-licence"
+        },
+        {
+          "service_key": "uk_gov_private_renting_33108e",
+          "url": "https://www.gov.uk/private-renting",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/private-renting"
+        },
+        {
+          "service_key": "uk_gov_universal_credit_cc7d6e",
+          "url": "https://www.gov.uk/universal-credit",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/universal-credit"
+        },
+        {
+          "service_key": "uk_gov_housing_and_universal_credit_f09c2f",
+          "url": "https://www.gov.uk/housing-and-universal-credit",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/housing-and-universal-credit"
+        },
+        {
+          "service_key": "uk_gov_renting_out_a_property_855b3c",
+          "url": "https://www.gov.uk/renting-out-a-property",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/renting-out-a-property"
+        },
+        {
+          "service_key": "uk_gov_pay_dartford_crossing_charge_aaca83",
+          "url": "https://www.gov.uk/pay-dartford-crossing-charge",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/pay-dartford-crossing-charge"
+        },
+        {
+          "service_key": "uk_gov_assured_periodic_tenancies_tenants_00aeb5",
+          "url": "https://www.gov.uk/assured-periodic-tenancies-tenants",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/assured-periodic-tenancies-tenants"
+        },
+        {
+          "service_key": "uk_gov_rent_room_in_your_home_1bfcfd",
+          "url": "https://www.gov.uk/rent-room-in-your-home",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/rent-room-in-your-home"
+        },
+        {
+          "service_key": "uk_gov_assured_tenancy_agreements_a_guide_for_landlords_983b24",
+          "url": "https://www.gov.uk/assured-tenancy-agreements-a-guide-for-landlords",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/assured-tenancy-agreements-a-guide-for-landlords"
+        },
+        {
+          "service_key": "uk_gov_housing_benefit_c00cb2",
+          "url": "https://www.gov.uk/housing-benefit",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/housing-benefit"
+        },
+        {
+          "service_key": "uk_gov_pension_credit_62451a",
+          "url": "https://www.gov.uk/pension-credit",
+          "category": "生活行政",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/pension-credit"
+        },
+        {
+          "service_key": "uk_gov_bring_pet_to_great_britain_bc7faf",
+          "url": "https://www.gov.uk/bring-pet-to-great-britain",
+          "category": "宠物与犬税",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/bring-pet-to-great-britain"
+        },
+        {
+          "service_key": "uk_gov_taking_your_pet_abroad_1a6481",
+          "url": "https://www.gov.uk/taking-your-pet-abroad",
+          "category": "宠物与犬税",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/taking-your-pet-abroad"
+        },
+        {
+          "service_key": "uk_gov_bringing_pet_animals_to_great_britain_1f355d",
+          "url": "https://www.gov.uk/bringing-pet-animals-to-great-britain",
+          "category": "宠物与犬税",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/bringing-pet-animals-to-great-britain"
+        },
+        {
+          "service_key": "uk_gov_bringing_food_into_great_britain_1e09e1",
+          "url": "https://www.gov.uk/bringing-food-into-great-britain",
+          "category": "宠物与犬税",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/bringing-food-into-great-britain"
+        },
+        {
+          "service_key": "uk_gov_student_finance_c0e891",
+          "url": "https://www.gov.uk/student-finance",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/student-finance"
+        },
+        {
+          "service_key": "uk_gov_student_finance_on_or_after_1_january_2027_0b87c9",
+          "url": "https://www.gov.uk/student-finance-on-or-after-1-january-2027",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/student-finance-on-or-after-1-january-2027"
+        },
+        {
+          "service_key": "uk_gov_disabled_students_allowance_dsa_6d294f",
+          "url": "https://www.gov.uk/disabled-students-allowance-dsa",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/disabled-students-allowance-dsa"
+        },
+        {
+          "service_key": "uk_gov_apply_for_student_finance_lifelong_learning_enti_6bc927",
+          "url": "https://www.gov.uk/apply-for-student-finance-lifelong-learning-entitlement",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/apply-for-student-finance-lifelong-learning-entitlement"
+        },
+        {
+          "service_key": "uk_gov_masters_loan_84496b",
+          "url": "https://www.gov.uk/masters-loan",
+          "category": "留学与大学",
+          "tags": [
+            "英国官方",
+            "GOV.UK"
+          ],
+          "api_path": "/masters-loan"
         }
       ]
     },
@@ -1996,6 +2340,226 @@
             "荷兰官方",
             "IND"
           ]
+        },
+        {
+          "service_key": "nl_gov_themes_family_health_and_care_health_insurance_a_e88ac9",
+          "url": "https://www.government.nl/themes/family-health-and-care/health-insurance/applying-for-healthcare-benefit",
+          "category": "医保与保险",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_family_health_and_care_health_insurance_h_e322a3",
+          "url": "https://www.government.nl/themes/family-health-and-care/health-insurance/health-insurance-and-residence-permit",
+          "category": "医保与保险",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_family_health_and_care_health_insurance_n_2c8a09",
+          "url": "https://www.government.nl/themes/family-health-and-care/health-insurance/non-payment-of-premiums",
+          "category": "医保与保险",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_family_health_and_care_health_insurance_q_783436",
+          "url": "https://www.government.nl/themes/family-health-and-care/health-insurance/question-and-answer/health-insurance/when-and-how-can-i-change-my-health-insurance",
+          "category": "医保与保险",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_family_health_and_care_health_insurance_s_97538e",
+          "url": "https://www.government.nl/themes/family-health-and-care/health-insurance/standard-health-insurance",
+          "category": "医保与保险",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_transport_driving_licence_applying_for_a_2c3da4",
+          "url": "https://www.government.nl/themes/transport/driving-licence/applying-for-a-certificate-of-authenticity-of-a-driving-licence",
+          "category": "交通与驾照",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_transport_driving_licence_requesting_an_e_7cb45f",
+          "url": "https://www.government.nl/themes/transport/driving-licence/requesting-an-extract-from-the-driving-licence-register",
+          "category": "交通与驾照",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_b8213e",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/filing-a-tax-return",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_eb3870",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/income-tax-and-car-of-the-employer",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_1214f5",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/income-tax-rate",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_d3b769",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/preventing-tax-evasion-abroad-by-individuals",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_d3e04f",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/shortening-30-percent-ruling",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_taxes_benefits_and_allowances_income_tax_5b3a68",
+          "url": "https://www.government.nl/themes/taxes-benefits-and-allowances/income-tax/types-of-income-tax",
+          "category": "税务与社保",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_building_and_housing_housing_housing_asso_6ec3ec",
+          "url": "https://www.government.nl/themes/building-and-housing/housing/housing-associations",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_building_and_housing_housing_question_and_94151a",
+          "url": "https://www.government.nl/themes/building-and-housing/housing/question-and-answer/housing/can-my-landlord-ask-me-to-pay-a-deposit",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_building_and_housing_housing_question_and_dd5deb",
+          "url": "https://www.government.nl/themes/building-and-housing/housing/question-and-answer/housing/how-many-smoke-detectors",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_building_and_housing_housing_rented_housi_b9f2cf",
+          "url": "https://www.government.nl/themes/building-and-housing/housing/rented-housing",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_building_and_housing_housing_rented_housi_0c9de8",
+          "url": "https://www.government.nl/themes/building-and-housing/housing/rented-housing/applying-for-housing-benefit",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_gov_themes_migration_and_travel_foreign_citizens_wor_e99742",
+          "url": "https://www.government.nl/themes/migration-and-travel/foreign-citizens-working-in-the-netherlands/housing-for-eu-migrant-workers",
+          "category": "生活行政",
+          "tags": [
+            "荷兰中央政府",
+            "Government.nl"
+          ],
+          "publisher": "Government of the Netherlands",
+          "source_name": "荷兰中央政府 Government.nl"
+        },
+        {
+          "service_key": "nl_nvwa_topics_travelling_to_the_netherlands_with_your_d_05c8b0",
+          "url": "https://english.nvwa.nl/topics/travelling-to-the-netherlands-with-your-dog-or-cat",
+          "category": "宠物与犬税",
+          "tags": [
+            "带宠入荷",
+            "NVWA检疫"
+          ],
+          "publisher": "Netherlands Food and Consumer Product Safety Authority (NVWA)",
+          "source_name": "荷兰食品与消费品安全局 NVWA"
         }
       ]
     },
@@ -2699,6 +3263,285 @@
             "法国官方",
             "Service-Public"
           ]
+        },
+        {
+          "service_key": "fr_sp_f163",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F163",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f165",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f265",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F265",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34441",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f33967",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33967",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f11616",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11616",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f168",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F168",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f167",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F167",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1069",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f10874",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10874",
+          "category": "医保与保险",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1757",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1757",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1758",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1758",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1459",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1459",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34816",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34816",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32134",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32134",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f36341",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36341",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f32776",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32776",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f414",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F414",
+          "category": "交通与驾照",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1169",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1169",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f31267",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31267",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f375",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F375",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35323",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35323",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f31290",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31290",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1626",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1626",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f14750",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14750",
+          "category": "生活行政",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34877",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34877",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f1839",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1839",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34922",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34922",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f34986",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34986",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f21374",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21374",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
+        },
+        {
+          "service_key": "fr_sp_f35788",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35788",
+          "category": "宠物与犬税",
+          "tags": [
+            "法国官方",
+            "Service-Public"
+          ]
         }
       ]
     },
@@ -3128,6 +3971,186 @@
             "瑞士官方",
             "ch.ch"
           ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_cars_and_other_vehicles_b8e534",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/cycling-in-switzerland/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_cars_and_other_vehicles_a35982",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/motorway-vignette/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_cars_and_other_vehicles_79a64a",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/registering-and-deregistering-a-car-or-motorbike/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_cars_and_other_vehicles_cd9f07",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/cars-and-other-vehicles/vehicle-testing/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_driving_licence_exchangi_9f1f46",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/driving-licence/exchanging-your-driving-licence/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_driving_licence_internat_6e4bff",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/driving-licence/international-driving-licence/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_vehicles_and_traffic_driving_licence_learning_d166e9",
+          "url": "https://www.ch.ch/en/vehicles-and-traffic/driving-licence/learning-to-drive/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_apprenticeship_or_school_b4cd90",
+          "url": "https://www.ch.ch/en/school-and-education/apprenticeship-or-school/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_compulsory_education_sch_e6b6dd",
+          "url": "https://www.ch.ch/en/school-and-education/compulsory-education/school-and-kindergarten/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_compulsory_education_wha_e84441",
+          "url": "https://www.ch.ch/en/school-and-education/compulsory-education/what-comes-after-compulsory-education/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_higher_education_grants_8806c4",
+          "url": "https://www.ch.ch/en/school-and-education/higher-education/grants-and-student-loans/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_higher_education_lifelon_b7b661",
+          "url": "https://www.ch.ch/en/school-and-education/higher-education/lifelong-learning-for-adults/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_higher_education_recogni_ce4b51",
+          "url": "https://www.ch.ch/en/school-and-education/higher-education/recognition-of-foreign-qualifications/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_school_and_education_higher_education_studyin_af37f2",
+          "url": "https://www.ch.ch/en/school-and-education/higher-education/studying-in-switzerland/",
+          "category": "留学与大学",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_contract_reference_probation_period_empl_f626df",
+          "url": "https://www.ch.ch/en/work/contract--reference--probation-period/employment-contract-and-collective-agreements/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_contract_reference_probation_period_refe_7c3e53",
+          "url": "https://www.ch.ch/en/work/contract--reference--probation-period/reference-letter/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_family_and_work_absences_from_work_due_t_9a42e1",
+          "url": "https://www.ch.ch/en/work/family-and-work/absences-from-work-due-to-illness-or-accident/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_family_and_work_adoption_leave_e3a9f5",
+          "url": "https://www.ch.ch/en/work/family-and-work/adoption-leave/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_family_and_work_arranging_childcare_5ebc7c",
+          "url": "https://www.ch.ch/en/work/family-and-work/arranging-childcare/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
+        },
+        {
+          "service_key": "ch_chch_en_work_family_and_work_co_parental_leave_patern_f70ef1",
+          "url": "https://www.ch.ch/en/work/family-and-work/co-parental-leave-/-paternity-leave/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞士官方",
+            "ch.ch"
+          ]
         }
       ]
     },
@@ -3326,6 +4349,149 @@
             "奥地利官方",
             "oesterreich.gv.at"
           ]
+        },
+        {
+          "service_key": "at_oegv_en_themen_bildung_und_ausbildung_bildungskarenz_67968f",
+          "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/bildungskarenz_und_bildungsteilzeit",
+          "category": "留学与大学",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bildung_und_ausbildung_hochschulen_571044",
+          "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/hochschulen",
+          "category": "留学与大学",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bildung_und_ausbildung_lehre_und_beruf_f2e8f2",
+          "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/lehre-und-berufsbildende-schulen",
+          "category": "留学与大学",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bildung_und_ausbildung_schule_und_behi_3619f0",
+          "url": "https://www.oesterreich.gv.at/en/themen/bildung_und_ausbildung/schule-und-behinderung",
+          "category": "留学与大学",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_mobilitaet_elektro_scooter_quads_und_c_0da84c",
+          "url": "https://www.oesterreich.gv.at/en/themen/mobilitaet/Elektro-Scooter-Quads-und-Co",
+          "category": "交通与驾照",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_mobilitaet_elektroautos_und_e_mobilita_f62a42",
+          "url": "https://www.oesterreich.gv.at/en/themen/mobilitaet/elektroautos_und_e_mobilitaet",
+          "category": "交通与驾照",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_mobilitaet_inlineskates_rollschuhe_a9780f",
+          "url": "https://www.oesterreich.gv.at/en/themen/mobilitaet/inlineskates_rollschuhe",
+          "category": "交通与驾照",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bauen_und_wohnen_1_272926",
+          "url": "https://www.oesterreich.gv.at/en/themen/bauen_und_wohnen/1",
+          "category": "生活行政",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bauen_und_wohnen_abfall_19cebe",
+          "url": "https://www.oesterreich.gv.at/en/themen/bauen_und_wohnen/abfall",
+          "category": "生活行政",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bauen_und_wohnen_bauen_5c71f2",
+          "url": "https://www.oesterreich.gv.at/en/themen/bauen_und_wohnen/bauen",
+          "category": "生活行政",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_bauen_und_wohnen_grundstueckskauf_und_04aad3",
+          "url": "https://www.oesterreich.gv.at/en/themen/bauen_und_wohnen/grundstueckskauf_und_grundbuch",
+          "category": "生活行政",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_gesundheit_krankenhaussuche_a4ed9e",
+          "url": "https://www.oesterreich.gv.at/en/themen/gesundheit/krankenhaussuche",
+          "category": "医保与保险",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
+        },
+        {
+          "service_key": "at_oegv_en_themen_gesundheit_medizinische_versorgung_5040a9",
+          "url": "https://www.oesterreich.gv.at/en/themen/gesundheit/medizinische_versorgung",
+          "category": "医保与保险",
+          "tags": [
+            "奥地利官方",
+            "oesterreich.gv.at"
+          ],
+          "publisher": "Austrian Federal Chancellery (oesterreich.gv.at)",
+          "source_name": "奥地利联邦政务门户 oesterreich.gv.at"
         }
       ]
     },
@@ -3780,6 +4946,294 @@
             "爱尔兰官方",
             "Citizens Information"
           ]
+        },
+        {
+          "service_key": "ie_cit_en_health_drugs_and_medicines_cross_border_presc_aa971e",
+          "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/cross-border-prescriptions/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_drugs_and_medicines_drugs_payment_sche_0d797f",
+          "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/drugs-payment-scheme/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_drugs_and_medicines_long_term_illness_6f9d51",
+          "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/long-term-illness-scheme/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_drugs_and_medicines_prescribed_drugs_a_8e296f",
+          "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/prescribed-drugs-and-medicines/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_drugs_and_medicines_prescription_charg_2af86c",
+          "url": "https://www.citizensinformation.ie/en/health/drugs-and-medicines/prescription-charges-for-medical-card-holders/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_eu_healthcare_cross_border_directive_f59ecf",
+          "url": "https://www.citizensinformation.ie/en/health/eu-healthcare/cross-border-directive/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_eu_healthcare_endometriosis_surgery_ab_19935e",
+          "url": "https://www.citizensinformation.ie/en/health/eu-healthcare/endometriosis-surgery-abroad-interim-scheme-esais/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_health_eu_healthcare_travelling_for_healthcar_41ab8a",
+          "url": "https://www.citizensinformation.ie/en/health/eu-healthcare/travelling-for-healthcare/",
+          "category": "医保与保险",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_143526",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_418935",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/application-procedures-and-entry-requirements/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_560ac1",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/applying-for-college-and-the-cao/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_323c8d",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/springboard/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_44d0e6",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/taking-a-year-out-before-starting-college/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_6e6870",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/tertiary-education-programme/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_education_third_level_education_applying_to_c_6d74ee",
+          "url": "https://www.citizensinformation.ie/en/education/third-level-education/applying-to-college/third-level-admissions-scheme-for-students-from-disadvantaged-backgrounds/",
+          "category": "留学与大学",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_fbf024",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_6c42fa",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/categories-of-motor-vehicles-and-minimum-age-of-drivers-in-ireland/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_5390d1",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/exchanging-foreign-driving-permit/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_2d9d9d",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/full-driving-licence/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_082e7a",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/how-do-i-add-a-category-to-my-irish-driving-licence/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_travel_and_recreation_motoring_driver_licensi_d9e110",
+          "url": "https://www.citizensinformation.ie/en/travel-and-recreation/motoring/driver-licensing/international-driving-permit/",
+          "category": "交通与驾照",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_visas_for_ireland_permission_t_41b230",
+          "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/permission-to-land-in-ireland/",
+          "category": "居留与签证",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_visas_for_ireland_student_visa_386f0b",
+          "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/student-visas/",
+          "category": "居留与签证",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_visas_for_ireland_visa_require_b360d6",
+          "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visa-requirements-for-entering-ireland/",
+          "category": "居留与签证",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_visas_for_ireland_visas_for_bu_bc22df",
+          "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visas-for-business-people-visiting-ireland/",
+          "category": "居留与签证",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_visas_for_ireland_visas_for_to_0a84e5",
+          "url": "https://www.citizensinformation.ie/en/moving-country/visas-for-ireland/visas-for-tourists-visiting-ireland/",
+          "category": "居留与签证",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_7675ae",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_ea16e3",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/atypical-work-scheme/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_a41526",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/green-card-permits/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_80a00c",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/reactivation-employment-permit/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_aabc45",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/spousal-work-permit-scheme/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
+        },
+        {
+          "service_key": "ie_cit_en_moving_country_working_in_ireland_employment_c01fa7",
+          "url": "https://www.citizensinformation.ie/en/moving-country/working-in-ireland/employment-permits/work-permits/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "爱尔兰官方",
+            "Citizens Information"
+          ]
         }
       ]
     },
@@ -4020,6 +5474,116 @@
             "瑞典官方",
             "Migrationsverket"
           ]
+        },
+        {
+          "service_key": "se_fk_english_dental_care_subsidy_cc6c8b",
+          "url": "https://www.forsakringskassan.se/english/dental-care-subsidy",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_disability_197b4d",
+          "url": "https://www.forsakringskassan.se/english/disability",
+          "category": "医保与保险",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_electricity_support_for_2026_3c6e35",
+          "url": "https://www.forsakringskassan.se/english/electricity-support-for-2026",
+          "category": "医保与保险",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_for_employers_ab013c",
+          "url": "https://www.forsakringskassan.se/english/for-employers",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_health_care_in_sweden_for_visitors_from_8fba44",
+          "url": "https://www.forsakringskassan.se/english/health-care-in-sweden-for-visitors-from-the-eu-eea",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_how_and_when_your_benefits_are_paid_f99177",
+          "url": "https://www.forsakringskassan.se/english/how-and-when-your-benefits-are-paid",
+          "category": "医保与保险",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_job_seeker_b493cd",
+          "url": "https://www.forsakringskassan.se/english/job-seeker",
+          "category": "工作与蓝卡",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_fk_english_move_travel_work_study_or_receive_health_4d1db3",
+          "url": "https://www.forsakringskassan.se/english/move-travel-work-study-or-receive-health-care-abroad",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞典社保局",
+            "Försäkringskassan"
+          ],
+          "publisher": "Försäkringskassan (Swedish Social Insurance Agency)",
+          "source_name": "瑞典社会保险局 Försäkringskassan"
+        },
+        {
+          "service_key": "se_drive_en_road_driving_licences_i_have_a_driving_licenc_d669c1",
+          "url": "https://www.transportstyrelsen.se/en/road/driving-licences/i-have-a-driving-licence/foreign-driving-licences-in-sweden/",
+          "category": "交通与驾照",
+          "tags": [
+            "瑞典换驾照",
+            "Transportstyrelsen"
+          ],
+          "publisher": "Transportstyrelsen (Swedish Transport Agency)",
+          "source_name": "瑞典交通局 Transportstyrelsen"
+        },
+        {
+          "service_key": "se_pet_languages_english_swedish_board_of_agriculture_a_986c5c",
+          "url": "https://jordbruksverket.se/languages/english/swedish-board-of-agriculture/animals/pets---trade-and-travel/movement-of-dogs-cats-and-ferrets",
+          "category": "宠物与犬税",
+          "tags": [
+            "带宠入瑞典",
+            "农业署检疫"
+          ],
+          "publisher": "Jordbruksverket (Swedish Board of Agriculture)",
+          "source_name": "瑞典农业署 Jordbruksverket"
         }
       ]
     },
@@ -4230,6 +5794,231 @@
             "西班牙官方",
             "Administración"
           ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_3114b5",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/compraventa-bienes-inmuebles/impuestos",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_1ff9a1",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/compraventa-bienes-inmuebles/notarias-registros-propiedad",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_09c81f",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/elecciones/europeas",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_815c10",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/elecciones/municipales",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_6d8769",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/elecciones/votar-desde-extranjero",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_62eeb9",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/residencia/estancia",
+          "category": "居留与签证",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_ce5135",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/buscar-empleo",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_647bc7",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/condiciones-trabajo/contratos-salario",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_1a9d2f",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/condiciones-trabajo/finalizacion-contrato",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_1a0d4a",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/condiciones-trabajo/jornada-permisos",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_34cf30",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/condiciones-trabajo/prestaciones-desempleo",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_9fd7bd",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/doble-imposicion",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_0f0f56",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/impuesto-renta",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_d9f813",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/trabajo-jubilacion/fiscalidad/pensionistas-transfronterizos",
+          "category": "工作与蓝卡",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_a5a12a",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/compraventa/impuestos",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_994de1",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/compraventa/matriculacion",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_769318",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/itv",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_109186",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/normas-trafico-viales/distintivos-emisiones",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_95ed98",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/normas-trafico-viales/peajes-vinetas",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_cef6d3",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/vehiculos/normas-trafico-viales/trafico",
+          "category": "交通与驾照",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_be9001",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/consumidores/compraventa/devolucion",
+          "category": "生活行政",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_9ab9f3",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/consumidores/compraventa/garantias",
+          "category": "生活行政",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_ada23b",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/consumidores/compraventa/inmobiliario",
+          "category": "生活行政",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_799c1b",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/consumidores/compraventa/resolucion-conflictos",
+          "category": "生活行政",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
+        },
+        {
+          "service_key": "es_admin_en_tu_espacio_europeo_derechos_obligaciones_ciud_c7ad72",
+          "url": "https://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/consumidores/conexion-servicios/agua",
+          "category": "生活行政",
+          "tags": [
+            "西班牙官方",
+            "Administración"
+          ]
         }
       ]
     },
@@ -4396,6 +6185,2026 @@
             "意大利官方",
             "Permesso di soggiorno"
           ]
+        },
+        {
+          "service_key": "it_entrate_portale_web_english_nse_individuals_tax_identifi_6eea6b",
+          "url": "https://www.agenziaentrate.gov.it/portale/web/english/nse/individuals/tax-identification-number-for-foreign-citizens",
+          "category": "税务与社保",
+          "tags": [
+            "意大利税号",
+            "Codice Fiscale"
+          ],
+          "publisher": "Agenzia delle Entrate (Italian Revenue Agency)",
+          "source_name": "意大利税务局 Agenzia delle Entrate"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_html_a56b77",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_apertura_v_11b394",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti/apertura-variazione-chiusura-azienda-attivita.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_banche_dat_e98e20",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti/banche-dati.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_cassa_inte_6177b3",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti/cassa-integrazione-e-riqualificazione-del-personale.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_certificaz_32eb5b",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti/certificazioni-e-riconoscimenti.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_inps_it_en_imprese_e_liberi_professionisti_comunicazi_721d5f",
+          "url": "https://www.inps.it/it/en/imprese-e-liberi-professionisti/comunicazioni-per-adempimenti-contributivi.html",
+          "category": "税务与社保",
+          "tags": [
+            "意大利社保局",
+            "INPS"
+          ],
+          "publisher": "INPS (Italian National Social Security Institute)",
+          "source_name": "意大利国家社保局 INPS"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_about_italy_212a1f",
+          "url": "https://www.euraxess.it/italy/information-assistance/about-italy",
+          "category": "生活行政",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_accommodation_d7c782",
+          "url": "https://www.euraxess.it/italy/information-assistance/accommodation",
+          "category": "生活行政",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_culture_and_languag_922038",
+          "url": "https://www.euraxess.it/italy/information-assistance/culture-and-language",
+          "category": "生活行政",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_education_and_schoo_9e95eb",
+          "url": "https://www.euraxess.it/italy/information-assistance/education-and-schooling",
+          "category": "宠物与犬税",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_entry_conditions_a48e99",
+          "url": "https://www.euraxess.it/italy/information-assistance/entry-conditions",
+          "category": "居留与签证",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_family_ba3027",
+          "url": "https://www.euraxess.it/italy/information-assistance/family",
+          "category": "家庭与福利",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_funding_opportuniti_072ea1",
+          "url": "https://www.euraxess.it/italy/information-assistance/funding-opportunities-abroad",
+          "category": "交通与驾照",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_health_insurance_an_56830d",
+          "url": "https://www.euraxess.it/italy/information-assistance/health-insurance-and-medical-care",
+          "category": "交通与驾照",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_moving_italy_8c0731",
+          "url": "https://www.euraxess.it/italy/information-assistance/moving-italy",
+          "category": "生活行政",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_pension_rights_2b7c18",
+          "url": "https://www.euraxess.it/italy/information-assistance/pension-rights",
+          "category": "税务与社保",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_scientific_entrepre_7172a6",
+          "url": "https://www.euraxess.it/italy/information-assistance/scientific-entrepreneurship",
+          "category": "生活行政",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        },
+        {
+          "service_key": "it_euraxess_italy_information_assistance_taxationsalaries_95881b",
+          "url": "https://www.euraxess.it/italy/information-assistance/taxationsalaries",
+          "category": "税务与社保",
+          "tags": [
+            "意大利官方人才门户",
+            "EURAXESS"
+          ],
+          "publisher": "EURAXESS Italy (Ministry of University & Research)",
+          "source_name": "意大利官方外籍落地门户 EURAXESS Italy"
+        }
+      ]
+    },
+    {
+      "block_id": "DE",
+      "country_code": "DE",
+      "source_lang": "de",
+      "adapter": "official_html",
+      "source_name": "德国联邦各部委官方门户",
+      "publisher": "German Federal Ministries",
+      "region_level": "联邦",
+      "region_name": "Deutschland",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_bildung_und_te_cfd102",
+          "url": "https://familienportal.de/familienportal/familienleistungen/bildung-und-teilhabe",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_elterngeld_8e7fcc",
+          "url": "https://familienportal.de/familienportal/familienleistungen/elterngeld",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_elternzeit_e36798",
+          "url": "https://familienportal.de/familienportal/familienleistungen/elternzeit",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_familienleistu_25f1b7",
+          "url": "https://familienportal.de/familienportal/familienleistungen/familienleistungen-ueberblick",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_kindergeld_12b975",
+          "url": "https://familienportal.de/familienportal/familienleistungen/kindergeld",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_kinderzuschlag_f1d3ab",
+          "url": "https://familienportal.de/familienportal/familienleistungen/kinderzuschlag",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_mutterschaftsl_630d78",
+          "url": "https://familienportal.de/familienportal/familienleistungen/mutterschaftsleistungen",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_mutterschutz_d5f0a8",
+          "url": "https://familienportal.de/familienportal/familienleistungen/mutterschutz",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_steuerentlastu_7e742a",
+          "url": "https://familienportal.de/familienportal/familienleistungen/steuerentlastungen",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_unterhalt_fc2109",
+          "url": "https://familienportal.de/familienportal/familienleistungen/unterhalt",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_unterhaltsvors_de9916",
+          "url": "https://familienportal.de/familienportal/familienleistungen/unterhaltsvorschuss",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fam_familienportal_familienleistungen_weitere_leistu_da3345",
+          "url": "https://familienportal.de/familienportal/familienleistungen/weitere-leistungen",
+          "category": "家庭与福利",
+          "tags": [
+            "德国家庭部",
+            "育儿福利"
+          ],
+          "publisher": "Bundesministerium für Familie (Familienportal)",
+          "source_name": "德国联邦家庭部 Familienportal",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fed_shareddocs_en_articles_stv_roadtraffic_validity_6a4e2b",
+          "url": "https://bmdv.bund.de/SharedDocs/EN/Articles/StV/Roadtraffic/validity-foreign-driving-licences-in-germany.html",
+          "category": "交通与驾照",
+          "tags": [
+            "德国换驾照",
+            "联邦交通部"
+          ],
+          "publisher": "德国联邦交通部 BMDV",
+          "source_name": "德国联邦交通部 BMDV",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fed_en_krankenversicherung_3bbf38",
+          "url": "https://gesund.bund.de/en/krankenversicherung",
+          "category": "医保与保险",
+          "tags": [
+            "德国医保",
+            "法定公保",
+            "联邦卫生部"
+          ],
+          "publisher": "德国联邦卫生部 gesund.bund.de",
+          "source_name": "德国联邦卫生部 gesund.bund.de",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fed_web_en_issues_taxation_taxation_html_289b68",
+          "url": "https://www.bundesfinanzministerium.de/Web/EN/Issues/Taxation/taxation.html",
+          "category": "税务与社保",
+          "tags": [
+            "德国税务",
+            "联邦财政部"
+          ],
+          "publisher": "德国联邦财政部 BMF",
+          "source_name": "德国联邦财政部 BMF",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        },
+        {
+          "service_key": "de_fed_drv_en_home_home_node_html_274352",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/EN/Home/home_node.html",
+          "category": "税务与社保",
+          "tags": [
+            "德国养老金",
+            "DRV社保"
+          ],
+          "publisher": "德国联邦养老保险 DRV",
+          "source_name": "德国联邦养老保险 DRV",
+          "region_level": "联邦",
+          "region_name": "Deutschland"
+        }
+      ]
+    },
+    {
+      "block_id": "UK_NHS",
+      "country_code": "UK",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "英国国民医疗服务体系 NHS",
+      "publisher": "National Health Service (NHS England)",
+      "region_level": "国家级",
+      "region_name": "英国",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "uk_nhs_nhs_services_visiting_or_moving_to_england_how_t_343ce3",
+          "url": "https://www.nhs.uk/nhs-services/visiting-or-moving-to-england/how-to-access-nhs-services-in-england-if-you-are-visiting-from-abroad/",
+          "category": "医保与保险",
+          "tags": [
+            "英国NHS",
+            "GP注册",
+            "英国医保"
+          ]
+        },
+        {
+          "service_key": "uk_nhs_nhs_services_gps_how_to_register_with_a_gp_surge_b2cc02",
+          "url": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/",
+          "category": "医保与保险",
+          "tags": [
+            "英国NHS",
+            "GP注册",
+            "英国医保"
+          ]
+        },
+        {
+          "service_key": "uk_nhs_nhs_services_prescriptions_nhs_prescription_char_230e43",
+          "url": "https://www.nhs.uk/nhs-services/prescriptions/nhs-prescription-charges/",
+          "category": "医保与保险",
+          "tags": [
+            "英国NHS",
+            "GP注册",
+            "英国医保"
+          ]
+        },
+        {
+          "service_key": "uk_nhs_nhs_services_dentists_how_to_find_an_nhs_dentist_f48967",
+          "url": "https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist/",
+          "category": "医保与保险",
+          "tags": [
+            "英国NHS",
+            "GP注册",
+            "英国医保"
+          ]
+        },
+        {
+          "service_key": "uk_nhs_nhs_services_hospitals_going_into_hospital_1fa1a9",
+          "url": "https://www.nhs.uk/nhs-services/hospitals/going-into-hospital/",
+          "category": "医保与保险",
+          "tags": [
+            "英国NHS",
+            "GP注册",
+            "英国医保"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "FI",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "芬兰官方综合指南 InfoFinland & 移民局 Migri",
+      "publisher": "InfoFinland / Finnish Immigration Service",
+      "region_level": "国家级",
+      "region_name": "芬兰",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "fi_info_en_moving_to_finland_eu_citizens_77ac55",
+          "url": "https://infofinland.fi/en/moving-to-finland/eu-citizens",
+          "category": "入籍与长期居留",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_moving_to_finland_eu_citizens_registration_of_1bef69",
+          "url": "https://infofinland.fi/en/moving-to-finland/eu-citizens/registration-of-an-eu-citizens-right-of-residence",
+          "category": "入籍与长期居留",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_moving_to_finland_moving_to_finland_checklist_b3dd0f",
+          "url": "https://infofinland.fi/en/moving-to-finland/moving-to-finland-checklist",
+          "category": "居留与签证",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_moving_to_finland_non_eu_citizens_a_short_sta_cc9e68",
+          "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/a-short-stay-in-finland",
+          "category": "入籍与长期居留",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_moving_to_finland_non_eu_citizens_can_i_lose_906a13",
+          "url": "https://infofinland.fi/en/moving-to-finland/non-eu-citizens/can-i-lose-my-residence-permit",
+          "category": "入籍与长期居留",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_work_and_enterprise_during_employment_10cb95",
+          "url": "https://infofinland.fi/en/work-and-enterprise/during-employment",
+          "category": "工作与蓝卡",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_work_and_enterprise_during_employment_employm_f2f8d8",
+          "url": "https://infofinland.fi/en/work-and-enterprise/during-employment/employment-contract-and-terms-of-employment",
+          "category": "工作与蓝卡",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_work_and_enterprise_during_employment_end_of_26e188",
+          "url": "https://infofinland.fi/en/work-and-enterprise/during-employment/end-of-employment",
+          "category": "工作与蓝卡",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_work_and_enterprise_during_employment_health_2d9473",
+          "url": "https://infofinland.fi/en/work-and-enterprise/during-employment/health-and-safety-at-work",
+          "category": "医保与保险",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_work_and_enterprise_during_employment_holiday_7700ed",
+          "url": "https://infofinland.fi/en/work-and-enterprise/during-employment/holidays-and-leaves",
+          "category": "工作与蓝卡",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_education_applying_for_education_and_training_f327dd",
+          "url": "https://infofinland.fi/en/education/applying-for-education-and-training",
+          "category": "留学与大学",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_education_comprehensive_education_a774e1",
+          "url": "https://infofinland.fi/en/education/comprehensive-education",
+          "category": "留学与大学",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_education_early_childhood_education_efad55",
+          "url": "https://infofinland.fi/en/education/early-childhood-education",
+          "category": "留学与大学",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_education_financing_your_studies_c8cf8b",
+          "url": "https://infofinland.fi/en/education/financing-your-studies",
+          "category": "留学与大学",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_health_abortion_3ca810",
+          "url": "https://infofinland.fi/en/health/abortion",
+          "category": "医保与保险",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_health_childrens_health_5d8778",
+          "url": "https://infofinland.fi/en/health/childrens-health",
+          "category": "医保与保险",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_health_dental_care_048d29",
+          "url": "https://infofinland.fi/en/health/dental-care",
+          "category": "交通与驾照",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_health_disabled_persons_855c76",
+          "url": "https://infofinland.fi/en/health/disabled-persons",
+          "category": "医保与保险",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_health_disabled_persons_financial_support_for_a0a340",
+          "url": "https://infofinland.fi/en/health/disabled-persons/financial-support-for-disabled-persons",
+          "category": "医保与保险",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_housing_buying_a_home_84a5c5",
+          "url": "https://infofinland.fi/en/housing/buying-a-home",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_housing_homelessness_8ae4de",
+          "url": "https://infofinland.fi/en/housing/homelessness",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_housing_housing_allowance_0a20e9",
+          "url": "https://infofinland.fi/en/housing/housing-allowance",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_housing_housing_in_finland_e52248",
+          "url": "https://infofinland.fi/en/housing/housing-in-finland",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_family_balancing_family_life_and_work_4989d6",
+          "url": "https://infofinland.fi/en/family/balancing-family-life-and-work",
+          "category": "家庭与福利",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_family_children_ce4938",
+          "url": "https://infofinland.fi/en/family/children",
+          "category": "家庭与福利",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_family_children_bringing_up_children_in_finla_45412d",
+          "url": "https://infofinland.fi/en/family/children/bringing-up-children-in-finland",
+          "category": "家庭与福利",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_family_children_child_welfare_a4c459",
+          "url": "https://infofinland.fi/en/family/children/child-welfare",
+          "category": "家庭与福利",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_settling_in_finland_cost_of_living_in_finland_178810",
+          "url": "https://infofinland.fi/en/settling-in-finland/cost-of-living-in-finland",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_settling_in_finland_cost_of_living_in_finland_d24959",
+          "url": "https://infofinland.fi/en/settling-in-finland/cost-of-living-in-finland/financial-problems",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_settling_in_finland_do_you_need_an_interprete_a4bd88",
+          "url": "https://infofinland.fi/en/settling-in-finland/do-you-need-an-interpreter",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        },
+        {
+          "service_key": "fi_info_en_settling_in_finland_everyday_life_in_finland_956f68",
+          "url": "https://infofinland.fi/en/settling-in-finland/everyday-life-in-finland",
+          "category": "生活行政",
+          "tags": [
+            "芬兰官方",
+            "InfoFinland"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "DK",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "丹麦官方门户 Life in Denmark (borger.dk)",
+      "publisher": "Danish Agency for Digital Government (borger.dk)",
+      "region_level": "国家级",
+      "region_name": "丹麦",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "dk_life_working_cross_border_commuters_cross_border_work_8e0329",
+          "url": "https://lifeindenmark.borger.dk/working/cross-border-commuters/cross-border-worker-and-health-insurance",
+          "category": "医保与保险",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_cross_border_commuters_special_rules_on_974457",
+          "url": "https://lifeindenmark.borger.dk/working/cross-border-commuters/special-rules-on-cross-border-workers",
+          "category": "工作与蓝卡",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_equality_in_the_workspace_non_discrimina_e37088",
+          "url": "https://lifeindenmark.borger.dk/working/equality-in-the-workspace/non-discrimination-and-equal-treatment",
+          "category": "工作与蓝卡",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_equality_in_the_workspace_support_in_the_056580",
+          "url": "https://lifeindenmark.borger.dk/working/equality-in-the-workspace/support-in-the-event-of-unfair-treatment-to-workers-from-eu",
+          "category": "工作与蓝卡",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_finding_a_job_certificate_of_criminal_re_f5e0cf",
+          "url": "https://lifeindenmark.borger.dk/working/finding-a-job/certificate-of-criminal-record",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_finding_a_job_eures_0ebcf0",
+          "url": "https://lifeindenmark.borger.dk/working/finding-a-job/eures",
+          "category": "工作与蓝卡",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_working_finding_a_job_finding_and_taking_a_job_352fab",
+          "url": "https://lifeindenmark.borger.dk/working/finding-a-job/finding-and-taking-a-job",
+          "category": "工作与蓝卡",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_school_and_education_education_for_adults_educat_5d3b78",
+          "url": "https://lifeindenmark.borger.dk/school-and-education/education-for-adults/education-for-adults-with-dyslexia",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_school_and_education_education_for_adults_genera_164231",
+          "url": "https://lifeindenmark.borger.dk/school-and-education/education-for-adults/general-adult-education",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_school_and_education_education_for_adults_specia_96a07d",
+          "url": "https://lifeindenmark.borger.dk/school-and-education/education-for-adults/special-needs-education-for-adults",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_school_and_education_higher_education_admission_d9b488",
+          "url": "https://lifeindenmark.borger.dk/school-and-education/higher-education/admission-to-higher-education-in-denmark",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_school_and_education_higher_education_applicatio_1fd0c5",
+          "url": "https://lifeindenmark.borger.dk/school-and-education/higher-education/application-steps-to-higher-education",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_buying_energy_performance_cer_ddf2d8",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/buying/energy-performance-certification-of-buildings",
+          "category": "宠物与犬税",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_buying_property_assessments_a_b80c75",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/buying/property-assessments-and-property-taxes",
+          "category": "税务与社保",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_buying_purchasing_real_proper_ac0bd0",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/buying/purchasing-real-property",
+          "category": "生活行政",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_buying_the_digital_land_regis_eee190",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/buying/the-digital-land-register",
+          "category": "生活行政",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_construction_building_permit_fe3819",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/construction/building-permit",
+          "category": "居留与签证",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_housing_and_moving_construction_building_waste_2ae9fd",
+          "url": "https://lifeindenmark.borger.dk/housing-and-moving/construction/building-waste",
+          "category": "生活行政",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_family_and_children_adoption_do_you_want_to_adop_043d50",
+          "url": "https://lifeindenmark.borger.dk/family-and-children/adoption/do-you-want-to-adopt-a-child-from-the-family",
+          "category": "家庭与福利",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_family_and_children_adoption_do_you_wish_to_adop_c6f298",
+          "url": "https://lifeindenmark.borger.dk/family-and-children/adoption/do-you-wish-to-adopt-a-child-whom-you-do-not-know-beforehand",
+          "category": "家庭与福利",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_family_and_children_adoption_do_you_wish_to_adop_2f7872",
+          "url": "https://lifeindenmark.borger.dk/family-and-children/adoption/do-you-wish-to-adopt-your-spouse-or-partner-s-child",
+          "category": "家庭与福利",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_family_and_children_childcare_family_daycare_nur_66dc8f",
+          "url": "https://lifeindenmark.borger.dk/family-and-children/childcare/family-daycare--nurseries-and-kindergartens",
+          "category": "交通与驾照",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_family_and_children_childcare_income_based_dayca_50e415",
+          "url": "https://lifeindenmark.borger.dk/family-and-children/childcare/income-based-daycare-subsidy--sibling-subsidy-and-other-subsidies",
+          "category": "交通与驾照",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_pension_atp_livslang_pension_atp_contribution_ra_00a637",
+          "url": "https://lifeindenmark.borger.dk/pension/atp-livslang-pension/atp-contribution-rates-private-sector",
+          "category": "税务与社保",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_pension_atp_livslang_pension_atp_contribution_ra_372256",
+          "url": "https://lifeindenmark.borger.dk/pension/atp-livslang-pension/atp-contribution-rates-public-sector",
+          "category": "税务与社保",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_pension_atp_livslang_pension_atp_historical_cont_e6f6a8",
+          "url": "https://lifeindenmark.borger.dk/pension/atp-livslang-pension/atp-historical-contribution-rates",
+          "category": "税务与社保",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        },
+        {
+          "service_key": "dk_life_pension_atp_livslang_pension_how_atp_processes_y_099143",
+          "url": "https://lifeindenmark.borger.dk/pension/atp-livslang-pension/how-atp-processes-your-personal-data",
+          "category": "税务与社保",
+          "tags": [
+            "丹麦官方",
+            "Life in Denmark"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "NO",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "挪威移民局 UDI & 税务局 & 国家医疗门户",
+      "publisher": "Norwegian Directorate of Immigration (UDI)",
+      "region_level": "国家级",
+      "region_name": "挪威",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "no_udi_en_want_to_apply_work_immigration_c46ceb",
+          "url": "https://www.udi.no/en/want-to-apply/work-immigration/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_assisted_return_38a094",
+          "url": "https://www.udi.no/en/want-to-apply/assisted-return/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_citizenship_9fba54",
+          "url": "https://www.udi.no/en/want-to-apply/citizenship/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_family_immigration_f38352",
+          "url": "https://www.udi.no/en/want-to-apply/family-immigration/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_immigrants_passport_and_travel_35596f",
+          "url": "https://www.udi.no/en/want-to-apply/immigrants-passport-and-travel-document/",
+          "category": "工作与蓝卡",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_studies_1feb47",
+          "url": "https://www.udi.no/en/want-to-apply/studies/",
+          "category": "留学与大学",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_medical_treatment_for_citizens_79277f",
+          "url": "https://www.udi.no/en/want-to-apply/medical-treatment-for-citizens-of-countries-outside-the-eueea-area/",
+          "category": "留学与大学",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_permanent_residence_2d6c3a",
+          "url": "https://www.udi.no/en/want-to-apply/permanent-residence/",
+          "category": "留学与大学",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_residence_permit_for_victims_of_6cd390",
+          "url": "https://www.udi.no/en/want-to-apply/residence-permit-for-victims-of-abuse/",
+          "category": "留学与大学",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_residence_under_the_eueeu_regul_7b9b9e",
+          "url": "https://www.udi.no/en/want-to-apply/residence-under-the-eueeu-regulations/",
+          "category": "家庭与福利",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_residence_under_the_eueeu_regul_204161",
+          "url": "https://www.udi.no/en/want-to-apply/residence-under-the-eueeu-regulations/nordic-nationals-who-are-going-to-live-in-norway/",
+          "category": "家庭与福利",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_udi_en_want_to_apply_visit_and_holiday_817635",
+          "url": "https://www.udi.no/en/want-to-apply/visit-and-holiday/",
+          "category": "家庭与福利",
+          "tags": [
+            "挪威移民局",
+            "UDI"
+          ]
+        },
+        {
+          "service_key": "no_skatt_en_person_to_from_norway_to_0fb652",
+          "url": "https://www.skatteetaten.no/en/person/to-from-norway/to",
+          "category": "税务与社保",
+          "tags": [
+            "挪威税务局",
+            "Skatteetaten"
+          ],
+          "publisher": "Skatteetaten (Norwegian Tax Administration)",
+          "source_name": "挪威税务局 Skatteetaten"
+        },
+        {
+          "service_key": "no_skatt_en_person_to_from_norway_to_become_an_online_use_251d52",
+          "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/become-an-online-user",
+          "category": "税务与社保",
+          "tags": [
+            "挪威税务局",
+            "Skatteetaten"
+          ],
+          "publisher": "Skatteetaten (Norwegian Tax Administration)",
+          "source_name": "挪威税务局 Skatteetaten"
+        },
+        {
+          "service_key": "no_skatt_en_person_to_from_norway_to_foreign_registered_v_5ad46a",
+          "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/foreign-registered-vehicle",
+          "category": "交通与驾照",
+          "tags": [
+            "挪威税务局",
+            "Skatteetaten"
+          ],
+          "publisher": "Skatteetaten (Norwegian Tax Administration)",
+          "source_name": "挪威税务局 Skatteetaten"
+        },
+        {
+          "service_key": "no_skatt_en_person_to_from_norway_to_study_16a4dd",
+          "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/study",
+          "category": "留学与大学",
+          "tags": [
+            "挪威税务局",
+            "Skatteetaten"
+          ],
+          "publisher": "Skatteetaten (Norwegian Tax Administration)",
+          "source_name": "挪威税务局 Skatteetaten"
+        },
+        {
+          "service_key": "no_skatt_en_person_to_from_norway_to_work_a75562",
+          "url": "https://www.skatteetaten.no/en/person/to-from-norway/to/work",
+          "category": "税务与社保",
+          "tags": [
+            "挪威税务局",
+            "Skatteetaten"
+          ],
+          "publisher": "Skatteetaten (Norwegian Tax Administration)",
+          "source_name": "挪威税务局 Skatteetaten"
+        },
+        {
+          "service_key": "no_helse_en_foreigners_in_norway_eea_citizens_seeking_to_79b0bb",
+          "url": "https://www.helsenorge.no/en/foreigners-in-norway/eea-citizens-seeking-to-receive-healthcare-in-norway",
+          "category": "医保与保险",
+          "tags": [
+            "挪威医保",
+            "Helsenorge"
+          ],
+          "publisher": "Helsenorge (Norwegian Directorate of Health)",
+          "source_name": "挪威国家医疗门户 Helsenorge"
+        },
+        {
+          "service_key": "no_helse_en_foreigners_in_norway_healthcare_benefits_duri_8d192d",
+          "url": "https://www.helsenorge.no/en/foreigners-in-norway/healthcare-benefits-during-a-temporary-stay-in-norway",
+          "category": "医保与保险",
+          "tags": [
+            "挪威医保",
+            "Helsenorge"
+          ],
+          "publisher": "Helsenorge (Norwegian Directorate of Health)",
+          "source_name": "挪威国家医疗门户 Helsenorge"
+        },
+        {
+          "service_key": "no_helse_en_foreigners_in_norway_healthcare_for_persons_w_5a773b",
+          "url": "https://www.helsenorge.no/en/foreigners-in-norway/healthcare-for-persons-without-legal-residence",
+          "category": "医保与保险",
+          "tags": [
+            "挪威医保",
+            "Helsenorge"
+          ],
+          "publisher": "Helsenorge (Norwegian Directorate of Health)",
+          "source_name": "挪威国家医疗门户 Helsenorge"
+        },
+        {
+          "service_key": "no_helse_en_foreigners_in_norway_healthcare_rights_of_pen_b790d8",
+          "url": "https://www.helsenorge.no/en/foreigners-in-norway/healthcare-rights-of-pensioners-moving-to-norway",
+          "category": "医保与保险",
+          "tags": [
+            "挪威医保",
+            "Helsenorge"
+          ],
+          "publisher": "Helsenorge (Norwegian Directorate of Health)",
+          "source_name": "挪威国家医疗门户 Helsenorge"
+        }
+      ]
+    },
+    {
+      "country_code": "BE",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "比利时布鲁塞尔外籍事务署 & 政府门户",
+      "publisher": "Commissioner.brussels / Belgian Authorities",
+      "region_level": "国家级",
+      "region_name": "比利时",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_choosing_a_new_heat_d82a4f",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/choosing-a-new-heating-system",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_concluding_an_energ_829980",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/concluding-an-energy-contract-or-supply-contract",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_connection_and_disc_81994c",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/connection-and-disconnection-to-a-water-company",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_electricity_and_nat_55cedd",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/electricity-and-natural-gas-connection",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_energy_performance_5fe64a",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/energy-performance-certificate-epc-for-sale-or-rent-of-a-dwelling",
+          "category": "宠物与犬税",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_energy_performance_f5b311",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/energy-performance-legislation-for-new-construction-and-renovation-epb",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_inspection_and_main_66e795",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/inspection-and-maintenance-of-your-heating-system",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_moving_housing_and_energy_loans_for_energy_sa_c73993",
+          "url": "https://www.vlaanderen.be/en/moving-housing-and-energy/loans-for-energy-saving-investments-and-housing-quality",
+          "category": "生活行政",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_brussels_made_easy_32f3bd",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/brussels-made-easy",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_education_ca25ce",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/education",
+          "category": "留学与大学",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_education_early_child_care_74256d",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/education/early-child-care",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_education_education_system_46acfb",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/education/education-system",
+          "category": "留学与大学",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_housing_e34992",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/housing",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_housing_buying_or_selling_a_proper_cb9c07",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/housing/buying-or-selling-a-property",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_housing_finding_an_accomodation_7d6fff",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/housing/finding-an-accomodation",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_insurance_4b8542",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/insurance",
+          "category": "医保与保险",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_insurance_car_insurance_27a182",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/insurance/car-insurance",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_insurance_domestic_staff_insurance_40b2ab",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/insurance/domestic-staff-insurance",
+          "category": "医保与保险",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_just_arrived_f5c8aa",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/just-arrived",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_practical_daily_life_95120f",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/practical-daily-life",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_practical_daily_life_babysitters_a_d3de94",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/practical-daily-life/babysitters-and-nannies",
+          "category": "生活行政",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_practical_daily_life_health_a11883",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/practical-daily-life/health",
+          "category": "医保与保险",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_residence_formalities_eu_e1551d",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/residence-formalities-eu",
+          "category": "居留与签证",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_residence_formalities_eu_eu_civil_7ce4d5",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/residence-formalities-eu/eu-civil-servants-snes",
+          "category": "居留与签证",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_residence_formalities_eu_family_re_a16356",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/residence-formalities-eu/family-reunification",
+          "category": "家庭与福利",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_social_security_3fd4af",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/social-security",
+          "category": "税务与社保",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_social_security_family_allowances_38ea29",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/social-security/family-allowances",
+          "category": "税务与社保",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_social_security_healthcare_insuran_29d508",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/social-security/healthcare-insurance",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_taxes_564839",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/taxes",
+          "category": "税务与社保",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_taxes_annual_tax_form_6e38bb",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/taxes/annual-tax-form",
+          "category": "税务与社保",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_taxes_personal_income_tax_4e3399",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/taxes/personal-income-tax",
+          "category": "税务与社保",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_transport_137c82",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/transport",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_transport_administrative_formaliti_19ab52",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/transport/administrative-formalities",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_transport_alternative_mobility_sol_329227",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/transport/alternative-mobility-solutions",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_working_eu_e5badb",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/working-eu",
+          "category": "工作与蓝卡",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_bxl_i_am_an_expat_working_eu_employee_eu_0152eb",
+          "url": "https://www.commissioner.brussels/i-am-an-expat/working-eu/employee-eu",
+          "category": "工作与蓝卡",
+          "tags": [
+            "比利时官方",
+            "布鲁塞尔外籍署"
+          ]
+        },
+        {
+          "service_key": "be_vl_en_care_and_family_adopting_a_child_c469a1",
+          "url": "https://www.vlaanderen.be/en/care-and-family/adopting-a-child",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_care_and_family_childcare_f87bb8",
+          "url": "https://www.vlaanderen.be/en/care-and-family/childcare",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_care_and_family_facilities_for_mental_healthc_b4bd7e",
+          "url": "https://www.vlaanderen.be/en/care-and-family/facilities-for-mental-healthcare",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        },
+        {
+          "service_key": "be_vl_en_care_and_family_health_insurance_948ee1",
+          "url": "https://www.vlaanderen.be/en/care-and-family/health-insurance",
+          "category": "交通与驾照",
+          "tags": [
+            "比利时弗拉芒政府",
+            "Vlaanderen"
+          ],
+          "publisher": "Government of Flanders (vlaanderen.be)",
+          "source_name": "比利时弗拉芒政府门户"
+        }
+      ]
+    },
+    {
+      "country_code": "PT",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "葡萄牙官方外籍落地门户 EURAXESS Portugal",
+      "publisher": "FCT / EURAXESS Portugal",
+      "region_level": "国家级",
+      "region_name": "葡萄牙",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "pt_eur_portugal_information_assistance_accommodation_695499",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/accommodation",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_banking_ba9de1",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/banking",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_banking_list_ban_c9dc16",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/banking/list-banks-portugal",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_career_developme_83e12f",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/career-development",
+          "category": "交通与驾照",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_driving_portugal_366cc8",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/driving-portugal",
+          "category": "交通与驾照",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_entry_conditions_aa5d4d",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/entry-conditions",
+          "category": "居留与签证",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_family_related_i_420591",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/family-related-issues",
+          "category": "家庭与福利",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_family_related_i_aa11f4",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/family-related-issues/education-system-levels-portugal",
+          "category": "宠物与犬税",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_family_related_i_92efd6",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/family-related-issues/international-schools",
+          "category": "留学与大学",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_funding_opportun_19398c",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/funding-opportunities",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_intelectual_prop_1743be",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/intelectual-property-rights-ipr",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_job_opportunitie_0120fd",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/job-opportunities",
+          "category": "工作与蓝卡",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_medical_care_20b909",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/medical-care",
+          "category": "交通与驾照",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_portuguese_cultu_709e82",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/portuguese-culture",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_portuguese_langu_7c976e",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/portuguese-language-courses",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_recognition_dipl_ad8348",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/recognition-diplomas",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_science_portugal_16254d",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/science-portugal",
+          "category": "生活行政",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_taxation_salarie_d44608",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/taxation-salaries",
+          "category": "税务与社保",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        },
+        {
+          "service_key": "pt_eur_portugal_information_assistance_work_permit_9fdf30",
+          "url": "https://www.euraxess.pt/portugal/information-assistance/work-permit",
+          "category": "工作与蓝卡",
+          "tags": [
+            "葡萄牙官方",
+            "EURAXESS Portugal"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "PL",
+      "source_lang": "en",
+      "adapter": "official_html",
+      "source_name": "波兰官方外籍落地门户 EURAXESS Poland & NAWA",
+      "publisher": "NAWA / EURAXESS Poland",
+      "region_level": "国家级",
+      "region_name": "波兰",
+      "enabled": true,
+      "entries": [
+        {
+          "service_key": "pl_study_cost_living_poland_8d9339",
+          "url": "https://study.gov.pl/cost-living-poland",
+          "category": "留学与大学",
+          "tags": [
+            "波兰教育部NAWA",
+            "Study in Poland"
+          ],
+          "publisher": "Polish National Agency for Academic Exchange (NAWA)",
+          "source_name": "波兰官方留学门户 Study.gov.pl"
+        },
+        {
+          "service_key": "pl_study_scholarships_9f79af",
+          "url": "https://study.gov.pl/scholarships",
+          "category": "留学与大学",
+          "tags": [
+            "波兰教育部NAWA",
+            "Study in Poland"
+          ],
+          "publisher": "Polish National Agency for Academic Exchange (NAWA)",
+          "source_name": "波兰官方留学门户 Study.gov.pl"
+        },
+        {
+          "service_key": "pl_study_tuition_fees_5e073a",
+          "url": "https://study.gov.pl/tuition-fees",
+          "category": "留学与大学",
+          "tags": [
+            "波兰教育部NAWA",
+            "Study in Poland"
+          ],
+          "publisher": "Polish National Agency for Academic Exchange (NAWA)",
+          "source_name": "波兰官方留学门户 Study.gov.pl"
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_about_poland_046b47",
+          "url": "https://www.euraxess.pl/poland/information-assistance/about-poland",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_accommodation_08542b",
+          "url": "https://www.euraxess.pl/poland/information-assistance/accommodation",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_childcare_and_educ_a1eab0",
+          "url": "https://www.euraxess.pl/poland/information-assistance/childcare-and-education",
+          "category": "交通与驾照",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_daily_life_ada021",
+          "url": "https://www.euraxess.pl/poland/information-assistance/daily-life",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_health_insurance_a_e20e78",
+          "url": "https://www.euraxess.pl/poland/information-assistance/health-insurance-and-care",
+          "category": "交通与驾照",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_intellectual_prope_baa314",
+          "url": "https://www.euraxess.pl/poland/information-assistance/intellectual-property-rights-ipr",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_language_courses_46c5c2",
+          "url": "https://www.euraxess.pl/poland/information-assistance/language-courses",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_pesel_number_2fafb1",
+          "url": "https://www.euraxess.pl/poland/information-assistance/pesel-number",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_registration_munic_90ba0f",
+          "url": "https://www.euraxess.pl/poland/information-assistance/registration-municipalitydistrict",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_pregnancy_family_94ea1a",
+          "url": "https://www.euraxess.pl/poland/information-assistance/pregnancy-family",
+          "category": "家庭与福利",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_social_security_a732ba",
+          "url": "https://www.euraxess.pl/poland/information-assistance/social-security",
+          "category": "税务与社保",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_taxation_a1b74b",
+          "url": "https://www.euraxess.pl/poland/information-assistance/taxation",
+          "category": "税务与社保",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_recognition_qualif_df2656",
+          "url": "https://www.euraxess.pl/poland/information-assistance/recognition-qualifications",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_eur_poland_information_assistance_you_leave_poland_233ac5",
+          "url": "https://www.euraxess.pl/poland/information-assistance/you-leave-poland",
+          "category": "生活行政",
+          "tags": [
+            "波兰官方",
+            "EURAXESS Poland"
+          ]
+        },
+        {
+          "service_key": "pl_study_higher_education_institutions_c6c45a",
+          "url": "https://study.gov.pl/higher-education-institutions",
+          "category": "留学与大学",
+          "tags": [
+            "波兰教育部NAWA",
+            "Study in Poland"
+          ],
+          "publisher": "Polish National Agency for Academic Exchange (NAWA)",
+          "source_name": "波兰官方留学门户 Study.gov.pl"
         }
       ]
     }
