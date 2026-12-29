@@ -23,6 +23,8 @@ export function SessionHashBridge({ next }: { next: string }) {
       return;
     }
 
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+
     fetch("/auth/session", {
       method: "POST",
       headers: {
@@ -31,6 +33,7 @@ export function SessionHashBridge({ next }: { next: string }) {
       body: JSON.stringify({
         access_token: accessToken,
         refresh_token: refreshToken,
+        requireAdmin: true,
         next
       })
     })

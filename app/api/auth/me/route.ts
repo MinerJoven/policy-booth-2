@@ -25,7 +25,7 @@ export async function GET() {
 export async function DELETE() {
   const supabase = await createSupabaseServerClient();
   if (supabase) {
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
   }
   return NextResponse.json({ ok: true });
 }

@@ -26,7 +26,7 @@ export async function GET(request: NextRequest) {
   } = await supabase.auth.getUser();
 
   if (!(await hasAdminAccess(user?.email))) {
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
     return NextResponse.redirect(new URL(`/admin/login?error=not_admin&next=${encodeURIComponent(next)}`, request.url));
   }
 

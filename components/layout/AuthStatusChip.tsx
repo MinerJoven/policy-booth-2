@@ -11,6 +11,8 @@ interface AuthUser {
   isAdmin: boolean;
 }
 
+let hashBridgeInFlight: Promise<void> | null = null;
+
 export function AuthStatusChip() {
   const [user, setUser] = useState<AuthUser | null>(null);
   const [loginHref, setLoginHref] = useState(`${INDEX_PORTAL_URL}/auth`);
@@ -22,28 +24,37 @@ export function AuthStatusChip() {
     }
 
     async function syncAndLoad() {
-      // 1. 若从 Index 跨域跳转带有 hash session，先同步到本站服务端 cookie，再清 hash
-      if (typeof window !== "undefined" && window.location.hash.includes("access_token=")) {
+      // 1. 若从 Index 跨域跳转带有 hash session（且非 /admin/login 专用桥接页），先单次消费并立刻清 hash，防止并发重复消费 refresh_token
+      if (
+        typeof window !== "undefined" &&
+        !window.location.pathname.startsWith("/admin/login") &&
+        window.location.hash.includes("access_token=")
+      ) {
         const params = new URLSearchParams(window.location.hash.slice(1));
         const accessToken = params.get("access_token");
         const refreshToken = params.get("refresh_token");
-        if (accessToken && refreshToken) {
-          try {
-            await fetch("/auth/session", {
-              method: "POST",
-              headers: { "content-type": "application/json" },
-              body: JSON.stringify({
-                access_token: accessToken,
-                refresh_token: refreshToken,
-                next: window.location.pathname + window.location.search
-              })
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+
+        if (accessToken && refreshToken && !hashBridgeInFlight) {
+          hashBridgeInFlight = fetch("/auth/session", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({
+              access_token: accessToken,
+              refresh_token: refreshToken,
+              next: window.location.pathname + window.location.search
+            })
+          })
+            .then(() => undefined)
+            .catch(() => undefined)
+            .finally(() => {
+              hashBridgeInFlight = null;
             });
-          } catch {
-            // Ignore failed bridge silently
-          } finally {
-            window.history.replaceState(null, "", window.location.pathname + window.location.search);
-          }
         }
+      }
+
+      if (hashBridgeInFlight) {
+        await hashBridgeInFlight;
       }
 
       // 2. 查询当前登录态

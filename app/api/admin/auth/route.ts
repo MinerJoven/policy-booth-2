@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
   }
 
   if (action === "logout") {
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
     return NextResponse.redirect(new URL("/admin/login?error=signed_out", request.url), { status: 303 });
   }
 
@@ -42,7 +42,7 @@ export async function POST(request: NextRequest) {
   }
 
   if (!(await hasAdminAccess(data.user.email))) {
-    await supabase.auth.signOut();
+    await supabase.auth.signOut({ scope: "local" });
     return NextResponse.redirect(new URL(`/admin/login?error=not_admin&next=${encodeURIComponent(next)}`, request.url), {
       status: 303
     });
@@ -53,7 +53,7 @@ export async function POST(request: NextRequest) {
 
 export async function DELETE() {
   const supabase = await createSupabaseServerClient();
-  await supabase?.auth.signOut();
+  await supabase?.auth.signOut({ scope: "local" });
   return NextResponse.json({ data: { signedOut: true } });
 }
 

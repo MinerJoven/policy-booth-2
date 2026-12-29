@@ -8,8 +8,7 @@ const navItems = [
   { href: "/policies", label: "政策库" },
   { href: "/compare", label: "跨国对比" },
   { href: "/updates", label: "变动雷达" },
-  { href: "/saved", label: "我的清单" },
-  { href: "/jobs", label: "德国岗位" }
+  { href: "/saved", label: "我的清单" }
 ];
 
 export function Header() {
@@ -51,6 +50,12 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <a
+            href={`${INDEX_PORTAL_URL}/talent-exchange`}
+            className="focus-ring rounded-full px-3 py-1.5 text-sm font-semibold text-sub transition hover:bg-white hover:text-ink"
+          >
+            欧洲岗位
+          </a>
         </nav>
 
         <div className="shrink-0">
