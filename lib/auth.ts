@@ -5,7 +5,7 @@ import type { User } from "@supabase/supabase-js";
 import { getSupabasePublishableKey, getSupabaseUrl, hasSupabaseAuthEnv } from "@/lib/supabase-config";
 
 export const ADMIN_EMAIL = "joventien001@outlook.com";
-export const ADMIN_EMAIL_ALIASES: string[] = [];
+export const ADMIN_EMAIL_ALIASES = ["joventien001@gmail.com"];
 
 export function hasSupabaseAuthConfig() {
   return hasSupabaseAuthEnv();
